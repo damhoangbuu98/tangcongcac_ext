@@ -4,8 +4,8 @@
 //   data-message-streaming / data-message-complete, chữ trong [data-assistant-markdown-root];
 // - trang đã đăng nhập: ô nhập form[data-chatgpt-composer] [contenteditable="true"], lượt [data-talvt-turn-state]
 //   (in_progress → complete), chữ trong [data-dil-response].
-// Cổng chặn [data-gate-kind] (rate_limited / force_login / forbidden); dialog[open] = hộp mời đăng nhập sau vài tin ẩn
-// danh; trang kiểm tra Cloudflare.
+// Cổng chặn [data-gate-kind] (rate_limited / force_login / forbidden); dialog[open] (trừ hộp cookie) = hộp mời đăng
+// nhập sau vài tin ẩn danh; trang kiểm tra Cloudflare.
 // Cả hàm được gửi vào trang bằng toString() nên phải tự chứa mọi thứ nó dùng, và trả CHUỖI JSON.
 
 function chatgptPage(request) {
@@ -177,7 +177,8 @@ function chatgptPage(request) {
                 var retry = panel.querySelector('[data-retry-after]');
                 if (retry) { out.retryAfter = retry.getAttribute('data-retry-after') || ""; }
             }
-            out.dialogOpen = !!document.querySelector('dialog[open]');
+            // Hộp hỏi cookie (dialog#cookie-consent, thử thật 2026-12-14) không phải hộp mời đăng nhập.
+            out.dialogOpen = !!document.querySelector('dialog[open]:not(#cookie-consent)');
             out.challenge = /^just a moment/i.test(document.title || "") || !!document.querySelector('#challenge-form, #challenge-running, #cf-challenge-running, iframe[src*="challenges.cloudflare.com"]');
         } catch (e) { out.error = String(e); }
         return out;

@@ -6,9 +6,12 @@ load("page.js");
 // từ DOM tới khi xong. Trình duyệt ẩn dùng chung cookie với app ⇒ đăng nhập ChatGPT ở nút "Mở trang đăng nhập" của
 // Cấu hình tiện ích (hoặc ở AI ChatGPT Web của app) là ở đây dùng được. Chưa đăng nhập thì ChatGPT chỉ cho vài tin.
 // Nhịp chờ theo client ChatGPT Web của app (ChatGPTWebClient+Turn).
+// Thử thật 2026-12-14 (chưa đăng nhập, giả lập điện thoại): ?temporary-chat=true bị chuyển sang /auth/login ⇒ chưa đăng
+// nhập thì mở lại trang chủ (trang ẩn danh, ô nhập vẫn đúng hợp đồng).
 
 var ENGINE_LABEL = "ChatGPT Web";
 var HOME_URL = "https://chatgpt.com/?temporary-chat=true";
+var ANONYMOUS_URL = "https://chatgpt.com/";
 var LOGIN_HINT = "vào Cấu hình tiện ích › Mở trang đăng nhập";
 var POLL_MS = 500;
 var SETTLE_MS = 1000;            // tin đã xong và chữ đứng yên chừng này ⇒ xong
@@ -38,6 +41,12 @@ function execute(text, from, to, source, model, style) {
         browser.launch(HOME_URL, 20000);
         page(browser, "guard");
         var opened = waitForComposer(browser);
+        if (opened.loginRedirect) {
+            console.log("[" + ENGINE_LABEL + "] Chat tạm đòi đăng nhập ⇒ dùng trang ẩn danh");
+            browser.launch(ANONYMOUS_URL, 20000);
+            page(browser, "guard");
+            opened = waitForComposer(browser);
+        }
         if (opened.error) { return Response.error(opened.error); }
         var sent = sendPrompt(browser, prompt);
         if (sent.error) { return Response.error(sent.error); }
@@ -96,6 +105,10 @@ function waitForComposer(browser) {
         } else {
             missed = 0;
             if (snap.gated) { return { error: gateError(snap) }; }
+            if ((snap.path || "").indexOf("/auth/") === 0) {
+                return { loginRedirect: true,
+                    error: ENGINE_LABEL + " đòi đăng nhập: " + LOGIN_HINT + " để đăng nhập ChatGPT rồi dịch lại." };
+            }
             if (snap.composer) {
                 if (!composerSeenAt) { composerSeenAt = Date.now(); }
                 if (snap.ready || Date.now() - composerSeenAt >= READY_GRACE_MS) {

@@ -21,6 +21,15 @@ function googlePageSnapshot() {
         return count;
     }
 
+    // Chữ chỉ dành cho trình đọc màn hình (thử thật 2026-12-14: Google tô sáng một cụm bằng <mark> và chèn hai span
+    // " [Bắt đầu phần được đánh dấu] " / " [Kết thúc phần được đánh dấu] " — position:absolute, clip rect(0…), 1×1 px).
+    function isScreenReaderOnly(n, cs) {
+        if (cs.position !== "absolute" && cs.position !== "fixed") { return false; }
+        if ((cs.clip || "").indexOf("rect(0") === 0) { return true; }
+        if (/inset\(\s*50%/.test(cs.clipPath || "")) { return true; }
+        return cs.overflow === "hidden" && n.offsetWidth <= 1 && n.offsetHeight <= 1;
+    }
+
     // Duyệt cây DOM thật: bỏ phần ẩn, [data-ignore-copy], nút (chip trích dẫn), svg; khối ⇒ xuống dòng, li ⇒ "- ".
     // Không bỏ [role="button"]: tên thực thể trong câu trả lời là <span role="button">.
     function collectText(root) {
@@ -31,7 +40,7 @@ function googlePageSnapshot() {
             if (n.nodeType !== 1) { return; }
             if (skip[n.tagName] || n.hasAttribute("data-ignore-copy")) { return; }
             var cs = window.getComputedStyle(n);
-            if (cs.display === "none" || cs.visibility === "hidden") { return; }
+            if (cs.display === "none" || cs.visibility === "hidden" || isScreenReaderOnly(n, cs)) { return; }
             if (n.tagName === "BR") { parts.push("\n"); return; }
             var block = /^(block|flex|grid|list-item|table)/.test(cs.display);
             if (block) { parts.push("\n"); }

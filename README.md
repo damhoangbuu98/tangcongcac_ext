@@ -43,9 +43,10 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
   đổi giao diện thì sửa `src/page.js`.
 - Cấu hình tiện ích: **Prompt dịch** (`{from}` / `{to}` = ngôn ngữ, `{text}` = chỗ đặt các dòng, bỏ trống thì nối cuối)
   và **Chờ tối đa** (giây). Luật định dạng luôn được thêm sau prompt: mỗi dòng gửi đi mang mã `[n]`, câu trả lời phải giữ
-  đúng mã để ghép lại đúng từng dòng (`src/prompt.js`, giống nhau ở hai tiện ích). Dòng AI bỏ sót ⇒ dịch QT; bỏ sót quá
-  1/4 số dòng ⇒ báo lỗi để app dịch QT cả lô.
+  đúng mã để ghép lại đúng từng dòng (`src/prompt.js`, giống nhau ở hai tiện ích). Dòng AI bỏ sót ⇒ dịch QT (đích tiếng Việt;
+  đích khác giữ chữ gốc); bỏ sót quá 1/4 số dòng ⇒ báo lỗi để app lùi về QT cả lô.
 - Nút **Mở trang đăng nhập** (`support_url`) mở trang trong trình duyệt của app, dùng chung cookie với trình duyệt ẩn:
-  Google đòi xác minh không phải robot thì xác minh ở đó; ChatGPT chưa đăng nhập chỉ cho vài tin rồi mời đăng nhập.
-- Mỗi lô mở một trang mới (ChatGPT: chat tạm, không vào lịch sử). Chế độ AI của Google hay tóm tắt thay vì dịch đủ và
+  Google đòi xác minh không phải robot thì xác minh ở đó; ChatGPT chưa đăng nhập chỉ cho vài tin rồi mời đăng nhập (chưa đăng nhập thì
+  chat tạm `?temporary-chat=true` chuyển sang trang đăng nhập ⇒ tiện ích tự dùng trang ẩn danh `chatgpt.com/`).
+- Mỗi lô mở một trang mới (ChatGPT đã đăng nhập: chat tạm, không vào lịch sử). Chế độ AI của Google hay tóm tắt thay vì dịch đủ và
   có hạn mức số câu trả lời; chạy khi app ở nền có thể bị iOS tạm dừng trang.
