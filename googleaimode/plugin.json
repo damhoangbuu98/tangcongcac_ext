@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "name": "Chế độ AI Google",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://www.google.com",
+    "description": "Dịch bằng Chế độ AI của Google Search qua trình duyệt ẩn: không cần key, prompt sửa được ở Cấu hình tiện ích.",
+    "locale": "vi",
+    "type": "translate"
+  },
+  "script": {
+    "language": "language.js",
+    "translate": "translate.js"
+  },
+  "config": {
+    "support_auto_detect": true,
+    "max_line": 50,
+    "max_length": 2000,
+    "support_url": "https://www.google.com/search?udm=50&hl=vi",
+    "PROMPT": {
+      "title": "Prompt dịch",
+      "subtitle": "{from} / {to} = ngôn ngữ nguồn / đích, {text} = chỗ đặt các dòng cần dịch (bỏ trống thì nối cuối). Luật giữ mã dòng [n] luôn được thêm vào.",
+      "mode": "input",
+      "format": "text",
+      "default": "Bạn là dịch giả truyện. Dịch các dòng {from} dưới đây sang {to}: dịch đủ từng câu, không tóm tắt, không bỏ ý, không giải thích; văn phong truyện tự nhiên, xưng hô hợp ngữ cảnh; tên người, địa danh, môn phái, công pháp dịch theo âm Hán Việt (khi dịch sang tiếng Việt) và giữ nhất quán."
+    },
+    "TIMEOUT": {
+      "title": "Chờ tối đa (giây)",
+      "subtitle": "Thời gian chờ một lượt trả lời, 30–300 giây.",
+      "mode": "input",
+      "format": "number",
+      "default": "120"
+    }
+  }
+}

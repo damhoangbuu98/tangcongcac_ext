@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "name": "ChatGPT Web",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://chatgpt.com",
+    "description": "Dịch bằng ChatGPT trên web qua trình duyệt ẩn: không cần key, nên đăng nhập ChatGPT ở Cấu hình tiện ích; prompt sửa được.",
+    "locale": "vi",
+    "type": "translate"
+  },
+  "script": {
+    "language": "language.js",
+    "translate": "translate.js"
+  },
+  "config": {
+    "support_auto_detect": true,
+    "max_line": 80,
+    "max_length": 3000,
+    "support_url": "https://chatgpt.com/",
+    "PROMPT": {
+      "title": "Prompt dịch",
+      "subtitle": "{from} / {to} = ngôn ngữ nguồn / đích, {text} = chỗ đặt các dòng cần dịch (bỏ trống thì nối cuối). Luật giữ mã dòng [n] luôn được thêm vào.",
+      "mode": "input",
+      "format": "text",
+      "default": "Bạn là dịch giả truyện. Dịch các dòng {from} dưới đây sang {to}: dịch đủ từng câu, không tóm tắt, không bỏ ý, không giải thích; văn phong truyện tự nhiên, xưng hô hợp ngữ cảnh; tên người, địa danh, môn phái, công pháp dịch theo âm Hán Việt (khi dịch sang tiếng Việt) và giữ nhất quán."
+    },
+    "TIMEOUT": {
+      "title": "Chờ tối đa (giây)",
+      "subtitle": "Thời gian chờ một lượt trả lời, 30–300 giây.",
+      "mode": "input",
+      "format": "number",
+      "default": "180"
+    }
+  }
+}

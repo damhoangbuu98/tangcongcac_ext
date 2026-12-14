@@ -1,7 +1,7 @@
 {
   "metadata": {
     "author": "HuongMT",
-    "description": "Kho tiện ích video và âm thanh"
+    "description": "Kho tiện ích video, âm thanh và dịch"
   },
   "data": [
     {
@@ -96,6 +96,30 @@
       "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/nhaccuatui/icon.png",
       "description": "Nghe nhạc NhacCuaTui: BXH, Top 100, chủ đề, playlist, nghệ sĩ, lời bài hát (tới 320 kbps)",
       "type": "audio",
+      "nsfw": false
+    },
+    {
+      "name": "Chế độ AI Google",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/googleaimode/googleaimode.zip",
+      "version": 1,
+      "source": "https://www.google.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/googleaimode/icon.png",
+      "description": "Dịch bằng Chế độ AI của Google Search qua trình duyệt ẩn: không cần key, prompt sửa được ở Cấu hình tiện ích.",
+      "type": "translate",
+      "nsfw": false
+    },
+    {
+      "name": "ChatGPT Web",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/chatgptweb/chatgptweb.zip",
+      "version": 1,
+      "source": "https://chatgpt.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/chatgptweb/icon.png",
+      "description": "Dịch bằng ChatGPT trên web qua trình duyệt ẩn: không cần key, nên đăng nhập ChatGPT ở Cấu hình tiện ích; prompt sửa được.",
+      "type": "translate",
       "nsfw": false
     }
   ]
