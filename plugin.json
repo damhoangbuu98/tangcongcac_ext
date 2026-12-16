@@ -87,6 +87,18 @@
       "nsfw": false
     },
     {
+      "name": "YouTube Shorts",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/youtubeshorts/youtubeshorts.zip",
+      "version": 1,
+      "source": "https://www.youtube.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/youtubeshorts/icon.png",
+      "description": "Video ngắn YouTube Shorts xem dạng lướt dọc: theo hashtag, kênh và tìm kiếm chỉ ra Shorts, không cần đăng nhập. Phát bằng trình phát nhúng của YouTube.",
+      "type": "video",
+      "nsfw": false
+    },
+    {
       "name": "Zing MP3",
       "author": "FreeBook",
       "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/zingmp3/zingmp3.zip",

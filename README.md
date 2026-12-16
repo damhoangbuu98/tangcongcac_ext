@@ -17,6 +17,7 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | YanHH3D | `yanhh3d/` | yanhh3d.plus | Hoạt hình Trung Quốc |
 | AnimeHay | `animehay/` | animehay16.site | Anime Vietsub, hoạt hình Trung Quốc |
 | Douyin | `douyin/` | douyin.com | Video ngắn lướt dọc: trang 精选 và thể loại |
+| YouTube Shorts | `youtubeshorts/` | youtube.com | Video ngắn lướt dọc: hashtag, kênh, tìm kiếm chỉ ra Shorts |
 | Zing MP3 | `zingmp3/` | zingmp3.vn | Âm thanh: nhạc 128 kbps, lời bài hát, bài gợi ý |
 | NhacCuaTui | `nhaccuatui/` | nhaccuatui.com | Âm thanh: nhạc tới 320 kbps, lời bài hát, bài gợi ý |
 | Chế độ AI Google | `googleaimode/` | google.com | Dịch: Chế độ AI của Google Search, prompt sửa được |
@@ -38,6 +39,16 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
 - Tìm theo từ khoá cần đăng nhập Douyin nên chưa hỗ trợ: ô tìm nhận link (`douyin.com/video/…`, `v.douyin.com/…`,
   `iesdouyin.com/share/video/…`) hoặc mã video. Bài ảnh (图文) không có video, báo lỗi khi phát.
 - Douyin đòi xác minh trong trình duyệt ẩn ⇒ Cấu hình tiện ích › **Mở trang đăng nhập** để tự làm bước xác minh.
+- **YouTube Shorts**: chỉ đọc trang công khai, không cần đăng nhập:
+  - danh sách: tab Shorts của hashtag (`youtube.com/hashtag/<tag>/shorts`), của kênh (`/@handle/shorts`) và trang tìm
+    kiếm lọc Shorts (`results?search_query=…&sp=EgIQCQ%3D%3D`), đọc `ytInitialData`. Trang kế là chính request nối
+    trang của web (`POST /youtubei/v1/browse` hoặc `/search` với token trang đưa), `data2` giữ token đó dạng JSON;
+  - ô tìm nhận từ khoá, link hoặc mã video, link kênh / `@handle`, hoặc `#hashtag`;
+  - phát: track `webview` mở trình phát nhúng `youtube.com/embed/<id>`. Link luồng trong trang xem trả 403 nếu không có
+    player JS của YouTube đổi tham số `n`, nên tiện ích không dùng link đó (không chép, không chạy player JS). Trình phát
+    nhúng đòi app tự giới thiệu qua header `Referer` = `https://` + bundle id viết thường (YouTube API Services ›
+    Required Minimum Functionality): không có Referer báo lỗi 153, Referer youtube.com báo lỗi 152-4. `track.js` hỏi
+    trước trang embed với đúng Referer đó, video không phát nhúng được thì báo lý do của YouTube.
 
 ## Tiện ích âm thanh
 

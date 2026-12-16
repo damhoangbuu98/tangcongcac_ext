@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "YouTube Shorts",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://www.youtube.com",
+    "description": "Video ngắn YouTube Shorts xem dạng lướt dọc: theo hashtag, kênh và tìm kiếm chỉ ra Shorts, không cần đăng nhập. Phát bằng trình phát nhúng của YouTube.",
+    "locale": "vi",
+    "regexp": "(https?://)?((www|m)\\.)?youtube\\.com/shorts/[A-Za-z0-9_-]{11}/?([?#].*)?",
+    "type": "video",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}
