@@ -13,6 +13,7 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | MissAV | `missav/` | missav.ai | 18+ |
 | 123AV | `123av/` | 123av.com | 18+ |
 | xHamster | `xhamster/` | xhamster.com | 18+ |
+| xHamster Shorts | `xhamstershorts/` | xhamster.com | 18+, chỉ video ngắn lướt dọc |
 | Pornhub | `pornhub/` | pornhub.com | 18+ |
 | YanHH3D | `yanhh3d/` | yanhh3d.plus | Hoạt hình Trung Quốc |
 | AnimeHay | `animehay/` | animehay16.site | Anime Vietsub, hoạt hình Trung Quốc |
@@ -27,6 +28,14 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
 
 ## Tiện ích video ngắn
 
+- **xHamster Shorts** là tiện ích riêng, chỉ có Shorts — tiện ích `xhamster/` vẫn giữ nguyên để xem phim thường:
+  - tab **Shorts hay nhất** / **Shorts mới** ở đầu trang nguồn, và mỗi thể loại trong tab Thể loại mở thẳng tab shorts;
+  - danh sách đọc `window.initials.layoutPage.videoListProps.videoThumbProps` trên `/shorts/best`, `/shorts/newest`,
+    `/categories/<slug>/shorts` và `/tags/<slug>/shorts` (44–45 video/trang, 100 trang);
+    `paginationProps.pageLinkTemplate` cho đường dẫn trang kế (cùng path + `/{#}`); item trả `type: "short"`;
+  - ô tìm chỉ nhận link `/shorts/<slug>` (trang `/search/` của xHamster chỉ trả phim thường, nên tiện ích không đoán từ khoá);
+  - một short có `xplayerSettings.sources` dạng link HLS h264 thường, `layoutPage.momentProps` chứa tiêu đề / bìa / tags;
+    `toc` một tập, `chap` một track, `track` trả link m3u8 kèm `Referer`.
 - **Douyin**: danh sách trả item `type: "short"` nên chạm vào là mở feed lướt dọc của app. API web của Douyin ký mọi
   request (`a_bogus`, `msToken`, `ttwid`) và trả trang kiểm tra JavaScript cho request thường, nên tiện ích không gọi
   API đó:

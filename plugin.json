@@ -39,6 +39,18 @@
       "nsfw": true
     },
     {
+      "name": "xHamster Shorts",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/xhamstershorts/xhamstershorts.zip",
+      "version": 1,
+      "source": "https://xhamster.com",
+      "locale": "en",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/xhamstershorts/icon.png",
+      "description": "Chỉ xem video ngắn xHamster (18+) dạng lướt dọc: tab hay nhất / mới nhất, theo thể loại, dán link để mở một short.",
+      "type": "video",
+      "nsfw": true
+    },
+    {
       "name": "Pornhub",
       "author": "FreeBook",
       "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/pornhub/pornhub.zip",

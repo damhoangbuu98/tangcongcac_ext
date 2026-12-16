@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "xHamster Shorts",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://xhamster.com",
+    "description": "Video ngắn xHamster (18+) xem dạng lướt dọc: tab hay nhất / mới nhất và theo thể loại. Dán link /shorts/<slug> để mở một video.",
+    "locale": "en",
+    "regexp": "(https?://)?([a-z0-9-]+\\.)?xhamster[0-9]*\\.[a-z]+/shorts/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền",
+      "default": "https://xhamster.com",
+      "values": ["https://xhamster.com", "https://xhamster.desi", "https://xhamster2.com", "https://xhamster19.com"],
+      "mode": "select"
+    }
+  }
+}
