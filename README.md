@@ -16,12 +16,28 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | Pornhub | `pornhub/` | pornhub.com | 18+ |
 | YanHH3D | `yanhh3d/` | yanhh3d.plus | Hoạt hình Trung Quốc |
 | AnimeHay | `animehay/` | animehay16.site | Anime Vietsub, hoạt hình Trung Quốc |
+| Douyin | `douyin/` | douyin.com | Video ngắn lướt dọc: trang 精选 và thể loại |
 | Zing MP3 | `zingmp3/` | zingmp3.vn | Âm thanh: nhạc 128 kbps, lời bài hát, bài gợi ý |
 | NhacCuaTui | `nhaccuatui/` | nhaccuatui.com | Âm thanh: nhạc tới 320 kbps, lời bài hát, bài gợi ý |
 | Chế độ AI Google | `googleaimode/` | google.com | Dịch: Chế độ AI của Google Search, prompt sửa được |
 | ChatGPT Web | `chatgptweb/` | chatgpt.com | Dịch: ChatGPT trên web, prompt sửa được |
 
 Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài (cùng nội dung).
+
+## Tiện ích video ngắn
+
+- **Douyin**: danh sách trả item `type: "short"` nên chạm vào là mở feed lướt dọc của app. API web của Douyin ký mọi
+  request (`a_bogus`, `msToken`, `ttwid`) và trả trang kiểm tra JavaScript cho request thường, nên tiện ích không gọi
+  API đó:
+  - danh sách: trình duyệt ẩn của app mở trang 精选 (`douyin.com/jingxuan`, `/jingxuan/<thể loại>`) như người xem,
+    đọc các thẻ `[data-aweme-id]` đã hiện (`src/page.js`). Mỗi lần mở trang là một lô đề xuất mới nên `data2` chỉ đếm
+    trang, app tự bỏ link trùng;
+  - một video: trang chia sẻ công khai `iesdouyin.com/share/video/<id>/` (mở bằng UA điện thoại) có sẵn
+    `window._ROUTER_DATA`. Link phát `aweme.snssdk.com/aweme/v1/playwm/…` chuyển hướng 302 sang mp4 h264 trên CDN;
+    `track.js` đọc lại trang mỗi lần phát nên link luôn mới.
+- Tìm theo từ khoá cần đăng nhập Douyin nên chưa hỗ trợ: ô tìm nhận link (`douyin.com/video/…`, `v.douyin.com/…`,
+  `iesdouyin.com/share/video/…`) hoặc mã video. Bài ảnh (图文) không có video, báo lỗi khi phát.
+- Douyin đòi xác minh trong trình duyệt ẩn ⇒ Cấu hình tiện ích › **Mở trang đăng nhập** để tự làm bước xác minh.
 
 ## Tiện ích âm thanh
 

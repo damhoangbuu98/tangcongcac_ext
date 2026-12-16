@@ -75,6 +75,18 @@
       "nsfw": false
     },
     {
+      "name": "Douyin",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/douyin/douyin.zip",
+      "version": 1,
+      "source": "https://www.douyin.com",
+      "locale": "zh-CN",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/douyin/icon.png",
+      "description": "Video ngắn Douyin (抖音) xem dạng lướt dọc: trang 精选 và các thể loại, không cần đăng nhập. Tìm kiếm: dán link hoặc mã video.",
+      "type": "video",
+      "nsfw": false
+    },
+    {
       "name": "Zing MP3",
       "author": "FreeBook",
       "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/zingmp3/zingmp3.zip",
