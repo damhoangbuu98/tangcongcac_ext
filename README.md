@@ -13,7 +13,7 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | MissAV | `missav/` | missav.ai | 18+ |
 | 123AV | `123av/` | 123av.com | 18+ |
 | xHamster | `xhamster/` | xhamster.com | 18+ |
-| xHamster Shorts | `xhamstershorts/` | xhamster.com | 18+, chỉ video ngắn lướt dọc |
+| xHamster Shorts | `xhamstershorts/` | xhamster.com | NSFW, chỉ video ngắn lướt dọc |
 | Pornhub | `pornhub/` | pornhub.com | 18+ |
 | YanHH3D | `yanhh3d/` | yanhh3d.plus | Hoạt hình Trung Quốc |
 | AnimeHay | `animehay/` | animehay16.site | Anime Vietsub, hoạt hình Trung Quốc |

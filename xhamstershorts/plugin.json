@@ -4,7 +4,7 @@
     "author": "FreeBook",
     "version": 1,
     "source": "https://xhamster.com",
-    "description": "Video ngắn xHamster (18+) xem dạng lướt dọc: tab hay nhất / mới nhất và theo thể loại. Dán link /shorts/<slug> để mở một video.",
+    "description": "Video ngắn xHamster (NSFW) xem dạng lướt dọc: tab hay nhất / mới nhất và theo thể loại. Dán link /shorts/<slug> để mở một video.",
     "locale": "en",
     "regexp": "(https?://)?([a-z0-9-]+\\.)?xhamster[0-9]*\\.[a-z]+/shorts/[^/?#]+/?",
     "type": "video",
