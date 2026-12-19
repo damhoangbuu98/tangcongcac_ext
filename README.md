@@ -23,6 +23,7 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | NhacCuaTui | `nhaccuatui/` | nhaccuatui.com | Âm thanh: nhạc tới 320 kbps, lời bài hát, bài gợi ý |
 | Chế độ AI Google | `googleaimode/` | google.com | Dịch: Chế độ AI của Google Search, prompt sửa được |
 | ChatGPT Web | `chatgptweb/` | chatgpt.com | Dịch: ChatGPT trên web, prompt sửa được |
+| Thiên Địa | `thiendia/` | thiendia8.cc | Diễn đàn (NSFW): box, bài mới, chủ đề nhiều trang, tìm chủ đề |
 
 Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài (cùng nội dung).
 
@@ -86,3 +87,26 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
   chat tạm `?temporary-chat=true` chuyển sang trang đăng nhập ⇒ tiện ích tự dùng trang ẩn danh `chatgpt.com/`).
 - Mỗi lô mở một trang mới (ChatGPT đã đăng nhập: chat tạm, không vào lịch sử). Chế độ AI của Google hay tóm tắt thay vì dịch đủ và
   có hạn mức số câu trả lời; chạy khi app ở nền có thể bị iOS tạm dừng trang.
+
+## Tiện ích diễn đàn
+
+- **Thiên Địa** là tiện ích diễn đàn (loại `forum`, khung News & Forum của app) cho diễn đàn XenForo 2.3 tiếng Việt
+  `thiendia8.cc`, nội dung người lớn (NSFW). Khách (chưa đăng nhập) xem được phần lớn box; box trả trang đăng nhập
+  (HTTP 403, `template=login`) thì báo cần đăng nhập, bấm "Mở link lỗi" để đăng nhập trong trình duyệt của app.
+  - Trang nguồn: tab "Bài viết mới" (`/whats-new/posts/`, trang kế là link nút "Tiếp") và 8 box chính; Thể loại: mọi box
+    của `/forums/` (bỏ tiền tố "↳ "); Khám phá: không nhập gì thì hiện các chuyên mục + "Bài mới", nhập/dán link trang box
+    cha (Gái Gọi Hà Nội / Sài Gòn, Ăn Chơi…, Hẹn Hò) thì liệt kê box con (`.node` + lưới `a.gfCompact-item`), trang có cả
+    box con lẫn chủ đề (Góc Chị Em, Truyện Sex) có thêm mục "Chủ đề".
+  - Danh sách chủ đề đọc cả ba kiểu markup: `.structItem--thread` (box thường, Bài viết mới, tìm kiếm), `.tdpg-card`
+    (box Gái Gọi theo quận — không phân trang, nhãn giá / xác minh / nổi bật), `.gfCard` (box truyện dạng lưới — badge
+    Đang ra / Hoàn thành, nhãn 18+). Trang kế lấy từ `a.pageNav-jump--next`.
+  - Đọc chủ đề: `posts.js` đọc `article.message--post` và `article.message--article` (chủ đề kiểu bài viết), token là số
+    trang kế; app tự bỏ bài trùng theo id. Ảnh trong bài gửi kèm `Referer` qua `headers`; tệp đính kèm `file--linked`
+    (ảnh đã chèn trong bài) bị bỏ để không trùng ảnh. Cảm xúc: trang không có microdata nên đếm `<bdi>` trong
+    `.reactionsBar-link` (cộng "và N người khác"). Chức danh lấy chữ trong `.message-userTitle b`; trường hồ sơ đọc
+    `dt [title]` (Tham gia / Bài viết / Cảm xúc / Điểm).
+  - Tìm kiếm: chỉ tìm trong tiêu đề (`c[title_only]=1`); từ khoá quá phổ biến trả trang `template=error` nên báo lỗi
+    kèm câu của diễn đàn. URL chứa `[` `]` và khoảng trắng được mã hoá `%5B` `%5D` `%20` để app tải được.
+  - Tên miền: mặc định `https://thiendia8.cc` (chỉ tên miền này sống), đổi được ở Cấu hình tiện ích (`DOMAIN`, dạng nhập).
+  - Ngoài phạm vi: trình đọc truyện Hentai riêng (`/truyen/<id>/<chương>`), trang Hẹn Hò (báo lỗi nói rõ khi mở bằng
+    `list.js`), Game / Reels / Xổ Số.

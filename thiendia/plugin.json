@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Thiên Địa",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://thiendia8.cc",
+    "regexp": "^(https?://)?([a-z0-9-]+\\.)?thiendia[0-9]*\\.[a-z]+/(forums|threads)(/[^\\s]*)?$",
+    "description": "Diễn đàn Thiên Địa (nội dung người lớn, NSFW): duyệt box, bài viết mới, đọc chủ đề nhiều trang (trích dẫn, spoiler, ảnh, video, cảm xúc, chữ ký), tìm chủ đề",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "forum",
+    "tag": "nsfw",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền (đổi khi diễn đàn chuyển tên miền)",
+      "default": "https://thiendia8.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
