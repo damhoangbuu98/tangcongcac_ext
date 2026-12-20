@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "QMHSEX",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://qmhsex.app",
+    "regexp": "(https?://)?([a-z0-9-]+\\.)?qmhsex\\.[a-z]+/.*",
+    "description": "Video người lớn trên qmhsex.app: mới nhất, thể loại, tìm kiếm, video liên quan. Phát qua trình phát nhúng của trang (18+)",
+    "locale": "vi",
+    "type": "video",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền",
+      "default": "https://qmhsex.app",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

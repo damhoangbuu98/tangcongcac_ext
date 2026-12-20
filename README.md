@@ -15,6 +15,7 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | xHamster | `xhamster/` | xhamster.com | 18+ |
 | xHamster Shorts | `xhamstershorts/` | xhamster.com | NSFW, chỉ video ngắn lướt dọc |
 | Pornhub | `pornhub/` | pornhub.com | 18+ |
+| QMHSEX | `qmhsex/` | qmhsex.app | 18+ (phát qua trình phát nhúng của trang) |
 | YanHH3D | `yanhh3d/` | yanhh3d.plus | Hoạt hình Trung Quốc |
 | AnimeHay | `animehay/` | animehay16.site | Anime Vietsub, hoạt hình Trung Quốc |
 | Douyin | `douyin/` | douyin.com | Video ngắn lướt dọc: trang 精选 và thể loại |
@@ -26,6 +27,23 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | Thiên Địa | `thiendia/` | thiendia8.cc | Diễn đàn (NSFW): box, bài mới, chủ đề nhiều trang, tìm chủ đề |
 
 Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài (cùng nội dung).
+
+## Tiện ích video
+
+- **QMHSEX** là tiện ích video cho site WordPress tiếng Việt `qmhsex.app` (nội dung người lớn, NSFW):
+  - trang nguồn: tab "Mới nhất" (`/`); Thể loại: 23 danh mục đọc từ menu đầu trang + chân trang (gộp theo đường dẫn);
+  - tìm kiếm theo từ khoá `/?s=<kw>` (trang kế `/page/N/?s=<kw>`); ô tìm cũng nhận đường dẫn danh sách (`/clip-sex/`,
+    `/tag/<slug>/`, `/author/admin/`…) và tự nối `/page/N/` khi cuộn thêm;
+  - danh sách đọc `.loop-content .item` (20 video/trang, bìa `img`, link `h2.entry-title a`, tóm tắt `p.entry-summary`);
+    trang kế lấy từ `a.nextpostslink` / `link[rel=next]`; HTTP 404 (quá trang, từ khoá không có kết quả) ⇒ danh sách rỗng;
+  - chi tiết: `h1.entry-title`, bìa `og:image`, ngày đăng, người đăng (`admin`), thể loại `#extras a[rel="category tag"]`,
+    từ khoá `a[rel="tag"]`, 8 video liên quan `.related-posts .item` (đưa vào `suggests` như Pornhub);
+  - phát: video nằm trong iframe `p16-oec-sg-ibyteimg-com.streamvl.online/watch.php?v=<md5>` (mọi bài đều dùng iframe này).
+    Playlist HLS của nó có segment là **ảnh PNG nhồi dữ liệu TS** (`TSPIX002`, CDN `p16-lp-sg.ibyteimg.com`), trang tự giải
+    bằng canvas rồi đưa vào hls.js — AVPlayer không phát native được và tiện ích JS không giải PNG được, nên `track.js`
+    trả `webview` kèm `embed` để app mở thẳng trang trình phát trong WKWebView (không dò m3u8). `watch.php` trả 403 nếu
+    thiếu `Referer: https://qmhsex.app/` nên track gửi kèm header đó; trang phát dùng hls.js 1.5.20 + Artplayer, cần
+    `ManagedMediaSource` (iOS 17.1+) mới giải được segment PNG — iOS cũ hơn có thể không phát được (giới hạn của site).
 
 ## Tiện ích video ngắn
 

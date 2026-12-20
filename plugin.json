@@ -63,6 +63,18 @@
       "nsfw": true
     },
     {
+      "name": "QMHSEX",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/qmhsex/qmhsex.zip",
+      "version": 1,
+      "source": "https://qmhsex.app",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/qmhsex/icon.png",
+      "description": "Video người lớn trên qmhsex.app: mới nhất, thể loại, tìm kiếm, video liên quan. Phát qua trình phát nhúng của trang (18+)",
+      "type": "video",
+      "nsfw": true
+    },
+    {
       "name": "YanHH3D",
       "author": "FreeBook",
       "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/yanhh3d/yanhh3d.zip",
