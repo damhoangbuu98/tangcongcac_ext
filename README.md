@@ -101,10 +101,12 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
     (box Gái Gọi theo quận — không phân trang, nhãn giá / xác minh / nổi bật), `.gfCard` (box truyện dạng lưới — badge
     Đang ra / Hoàn thành, nhãn 18+). Trang kế lấy từ `a.pageNav-jump--next`.
   - Đọc chủ đề: `posts.js` đọc `article.message--post` và `article.message--article` (chủ đề kiểu bài viết), token là số
-    trang kế; app tự bỏ bài trùng theo id. Ảnh trong bài gửi kèm `Referer` qua `headers`; tệp đính kèm `file--linked`
-    (ảnh đã chèn trong bài) bị bỏ để không trùng ảnh. Cảm xúc: trang không có microdata nên đếm `<bdi>` trong
-    `.reactionsBar-link` (cộng "và N người khác"). Chức danh lấy chữ trong `.message-userTitle b`; trường hồ sơ đọc
-    `dt [title]` (Tham gia / Bài viết / Cảm xúc / Điểm).
+    trang kế; app tự bỏ bài trùng theo id. Ảnh trong bài gửi kèm `Referer` qua `headers`. Khối "Đính kèm": ảnh ⇒ `<img>`,
+    video ⇒ `<video>` (URL S3 `?hash=…`, phát tại chỗ), âm thanh ⇒ `<audio>` nối vào cuối bài; tệp khác vẫn là dòng 📎 cuối
+    bài. Theme gắn `file--linked` cho **mọi** tệp đính kèm nên không bỏ theo lớp đó — chỉ bỏ tệp trùng ảnh / video đã chèn
+    trong bài (đối chiếu slug `/attachments/<slug>` hoặc tên tệp với `bbImageWrapper` / `img` inline, URL video inline).
+    Cảm xúc: trang không có microdata nên đếm `<bdi>` trong `.reactionsBar-link` (cộng "và N người khác"). Chức danh lấy
+    chữ trong `.message-userTitle b`; trường hồ sơ đọc `dt [title]` (Tham gia / Bài viết / Cảm xúc / Điểm).
   - Tìm kiếm: chỉ tìm trong tiêu đề (`c[title_only]=1`); từ khoá quá phổ biến trả trang `template=error` nên báo lỗi
     kèm câu của diễn đàn. URL chứa `[` `]` và khoảng trắng được mã hoá `%5B` `%5D` `%20` để app tải được.
   - Tên miền: mặc định `https://thiendia8.cc` (chỉ tên miền này sống), đổi được ở Cấu hình tiện ích (`DOMAIN`, dạng nhập).

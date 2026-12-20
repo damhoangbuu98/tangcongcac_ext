@@ -464,22 +464,47 @@ function pickImage(img) {
     return '';
 }
 
-// Tệp đính kèm cuối bài: ảnh ⇒ HTML `<img>` nối vào nội dung; tệp khác ⇒ `attachments` của hợp đồng.
-// Bỏ `li.file--linked` (ảnh đã chèn trong bài — XenForo vẫn để lại trong khối đính kèm, nối nữa là trùng ảnh).
-function postAttachments(article) {
+// Tệp đính kèm cuối bài: ảnh ⇒ HTML `<img>` nối vào nội dung; video ⇒ `<video>`, âm thanh ⇒ `<audio>`; tệp khác ⇒
+// `attachments` của hợp đồng. Theme Thiên Địa gắn `file--linked` cho **mọi** tệp trong khối "Đính kèm" (kể cả tệp không
+// chèn trong bài) nên không bỏ theo lớp đó: chỉ bỏ tệp đã hiện trong bài — ảnh chèn inline (`div.bbImageWrapper` / `img`
+// cùng slug `/attachments/<slug>` hoặc cùng tên) và video inline (cùng URL, bỏ query).
+function postAttachments(article, body) {
+    var inlineSlugs = {};
+    var inlineNames = {};
+    var inlineVideos = {};
+    if (body) {
+        body.select('.bbImageWrapper, img').forEach(function (el) {
+            var url = absUrl(el.attr('data-src') || el.attr('src') || '');
+            var m = /\/attachments\/([^\/?#]+?)(?:\.\d+)?\/?(?:[?#].*)?$/i.exec(url);
+            if (m) inlineSlugs[m[1].toLowerCase()] = 1;
+            var title = cleanText(el.attr('title')).toLowerCase();
+            if (title) inlineNames[title] = 1;
+        });
+        body.select('video').forEach(function (v) {
+            var srcs = [v.attr('src'), v.select('source[src]').attr('src')];
+            for (var i = 0; i < srcs.length; i++) {
+                var u = absUrl(srcs[i]).split('?')[0].split('#')[0];
+                if (u) inlineVideos[u] = 1;
+            }
+        });
+    }
     var images = [];
     var files = [];
     article.select('.message-attachments li.file, .message-attachments li.attachment').forEach(function (li) {
-        if (/\bfile--linked\b/.test(String(li.className() || ''))) return;
-        var a = firstOf(li, 'a.file-preview') || firstOf(li, 'a[href*="/attachments/"]');
+        var a = firstOf(li, 'a.file-preview') || firstOf(li, 'a[href]');
         var link = a ? absUrl(a.attr('href')) : '';
         if (!link) return;
-        var name = cleanText(li.select('.file-name').text()) || cleanText(li.select('img').attr('alt'));
+        var name = cleanText(li.select('.file-name').text()) || cleanText(li.select('.file-name').attr('title')) || cleanText(li.select('img').attr('alt'));
         var kind = String(a ? a.attr('data-type') : '').toLowerCase();
+        var slug = /\/attachments\/([^\/?#]+?)(?:\.\d+)?\/?(?:[?#].*)?$/i.exec(link);
+        if ((slug && inlineSlugs[slug[1].toLowerCase()]) || (name && inlineNames[name.toLowerCase()]) || inlineVideos[link.split('?')[0].split('#')[0]]) return;
+        var hasVideo = li.select('video').size() > 0;
         if (kind === 'image' || !kind && li.select('img').size() > 0 && /\.(jpe?g|png|gif|webp|bmp|heic|avif)\b/i.test(name || link)) {
             images.push('<p><img src="' + escapeHtml(link) + '"></p>');
-        } else if (kind === 'video' || /\.(mp4|m4v|mov|webm)\b/i.test(name)) {
+        } else if (kind === 'video' || hasVideo || /\.(mp4|m4v|mov|webm)\b/i.test(name)) {
             images.push('<video controls src="' + escapeHtml(link) + '"></video>');
+        } else if (kind === 'audio' || /\.(mp3|m4a|aac|ogg|opus|wav|flac)\b/i.test(name)) {
+            images.push('<audio controls src="' + escapeHtml(link) + '"></audio>');
         } else {
             files.push({ type: 'file', link: link, name: name, size: cleanText(li.select('.file-meta').text()) });
         }
@@ -557,7 +582,7 @@ function postItem(article, starter) {
         var t = cleanText(a.text());
         if (/^#\d+$/.test(t)) floor = t.replace('#', '');
     });
-    var attachments = postAttachments(article);
+    var attachments = postAttachments(article, body);
     var reactions = postReactions(article);
     var post = {
         id: String(article.attr('data-content') || article.attr('id') || ''),

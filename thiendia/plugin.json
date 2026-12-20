@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Thiên Địa",
     "author": "FreeBook",
-    "version": 1,
+    "version": 2,
     "source": "https://thiendia8.cc",
     "regexp": "^(https?://)?([a-z0-9-]+\\.)?thiendia[0-9]*\\.[a-z]+/(forums|threads)(/[^\\s]*)?$",
     "description": "Diễn đàn Thiên Địa (nội dung người lớn, NSFW): duyệt box, bài viết mới, đọc chủ đề nhiều trang (trích dẫn, spoiler, ảnh, video, cảm xúc, chữ ký), tìm chủ đề",
