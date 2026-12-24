@@ -16,6 +16,7 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | xHamster Shorts | `xhamstershorts/` | xhamster.com | NSFW, chỉ video ngắn lướt dọc |
 | Pornhub | `pornhub/` | pornhub.com | 18+ |
 | QMHSEX | `qmhsex/` | qmhsex.app | 18+ (phát qua trình phát nhúng của trang) |
+| xNhau | `xnhauvn/` | xnhauvn.com | 18+ (phát mp4 trực tiếp) |
 | YanHH3D | `yanhh3d/` | yanhh3d.plus | Hoạt hình Trung Quốc |
 | Tu Tiên Hội | `tutienhoi/` | tutienhoi.com | Phim ngắn, truyện tranh động Trung Quốc (phát qua trình phát nhúng của trang) |
 | AnimeHay | `animehay/` | animehay16.site | Anime Vietsub, hoạt hình Trung Quốc |
@@ -45,6 +46,24 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
     trả `webview` kèm `embed` để app mở thẳng trang trình phát trong WKWebView (không dò m3u8). `watch.php` trả 403 nếu
     thiếu `Referer: https://qmhsex.app/` nên track gửi kèm header đó; trang phát dùng hls.js 1.5.20 + Artplayer, cần
     `ManagedMediaSource` (iOS 17.1+) mới giải được segment PNG — iOS cũ hơn có thể không phát được (giới hạn của site).
+- **xNhau** là tiện ích video cho site tiếng Việt `xnhauvn.com` (nội dung người lớn, NSFW, KVS):
+  - trang nguồn: các tab Mới nhất (`/clip-sex-moi/`), Hot (`/clip-sex-hot/`), Hay nhất (`/clip-sex-hay/`); Thể loại đọc
+    link `/the-loai/<slug>/` từ trang `/the-loai/` (gộp menu đầu/chân trang, bỏ trùng);
+  - danh sách đọc `.list-videos .item` (bìa `img[data-original]`, link `a[href*="/video/"]`, tên `strong.title`, thời
+    lượng `.xnvn-dur`, người đăng `.xnvn-nm`, lượt xem `.views`, thời gian `.added em`); video "Riêng tư" gắn tag
+    `Riêng tư`. Trang kế là `/…/N/` cho tab/thể loại, xác định còn trang bằng `li.next a` của `.pagination`;
+  - tìm kiếm theo từ khoá `?q=<kw>` (trang 1); trang kế là AJAX của KVS
+    (`/search/?q=…&mode=async&function=get_block&block_id=list_videos_videos_list_search_result&…&from_videos=N&from_albums=N`).
+    Từ khoá không có kết quả thì trang không có block `#list_videos_videos_list_search_result_items` (chỉ có block đề
+    xuất) nên tiện ích trả danh sách rỗng;
+  - chi tiết: `h1` trong `.headline`, bìa `og:image`, người đăng `.block-user .username .name`, thể loại
+    `.info-content a`, thông tin `.block-details .info .item span` (thời lượng / lượt xem / đã đăng), mô tả
+    `.xnyt-descitem` (dự phòng meta description), video liên quan `#list_videos_related_videos_items .item` (đưa vào
+    `suggests` như QMHSEX);
+  - phát: `xnConf.video_url` trong HTML trang video là mp4 trực tiếp `get_file/…/<id>.mp4/?v-acctoken=…`; link này trả
+    302 sang CDN `m.xnhaustream.com/…mp4?verify=…` (206, không cần cookie/Referer). Cả hai token đều hết hạn nên
+    `track.js` đọc lại trang video khi link cũ quá 20 phút rồi trả `native` (`video/mp4`). Video riêng tư / cần đăng
+    nhập không có `video_url` ⇒ báo lỗi rõ.
 
 - **Tu Tiên Hội** là tiện ích video cho `tutienhoi.com` (phim ngắn, truyện tranh động Trung Quốc có thuyết minh / phụ đề Việt):
   - danh sách `/browse`, `/bang-xep-hang`, `/phim-phan`, `/phim-le`, `/phim-hoan-thanh`; Thể loại đọc từ `/categories`;

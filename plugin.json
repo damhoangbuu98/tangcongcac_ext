@@ -75,6 +75,18 @@
       "nsfw": true
     },
     {
+      "name": "xNhau",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/xnhauvn/xnhauvn.zip",
+      "version": 1,
+      "source": "https://xnhauvn.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/xnhauvn/icon.png",
+      "description": "Video người lớn trên xnhauvn.com: mới nhất, hot, hay nhất, thể loại, tìm kiếm, video liên quan. Phát mp4 trực tiếp (18+)",
+      "type": "video",
+      "nsfw": true
+    },
+    {
       "name": "YanHH3D",
       "author": "FreeBook",
       "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/yanhh3d/yanhh3d.zip",

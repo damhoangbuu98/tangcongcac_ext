@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "xNhau",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://xnhauvn.com",
+    "regexp": "(https?://)?([a-z0-9-]+\\.)?xnhauvn\\.[a-z]+/.*",
+    "description": "Video người lớn trên xnhauvn.com: mới nhất, hot, hay nhất, thể loại, tìm kiếm, video liên quan. Phát mp4 trực tiếp (NSFW)",
+    "locale": "vi",
+    "type": "video",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền",
+      "default": "https://xnhauvn.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
