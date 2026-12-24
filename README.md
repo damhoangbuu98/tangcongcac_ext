@@ -53,7 +53,9 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
   - mỗi phim (hoặc mỗi phần) là **một video dài**, tập chỉ là mốc thời gian. Mục lục vẫn chia từng tập, link
     `/xem-phim/<slug>/?ep=<n>` để trang mở đúng mốc; phim nhiều phần chia nhóm Phần 1, Phần 2…;
   - phát: trang chỉ đưa playlist cho trình phát của mình và segment là ảnh PNG nên AVPlayer không phát được;
-    `track.js` trả `webview` kèm `embed` để mở thẳng trang xem (`#player` cuộn tới khung phim). Hết tập, video chạy
+    `track.js` trả `webview` là một trang HTML nhỏ (cùng gốc `host`) mở trang xem trong iframe rồi ẩn mọi thứ trừ khối
+    `#player`, nên chỉ thấy trình phát. App dò link trang HTML này trước khi nhúng: trong webview dò (có handler
+    `fbNetCapture`) trang tự chuyển tới địa chỉ lỗi để app thôi dò ngay, không chờ hết 20 giây. Hết tập, video chạy
     tiếp sang tập sau nhưng app vẫn ghi tập đã bấm.
 
 ## Tiện ích video ngắn
