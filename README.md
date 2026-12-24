@@ -17,6 +17,7 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | Pornhub | `pornhub/` | pornhub.com | 18+ |
 | QMHSEX | `qmhsex/` | qmhsex.app | 18+ (phát qua trình phát nhúng của trang) |
 | YanHH3D | `yanhh3d/` | yanhh3d.plus | Hoạt hình Trung Quốc |
+| Tu Tiên Hội | `tutienhoi/` | tutienhoi.com | Phim ngắn, truyện tranh động Trung Quốc (phát qua trình phát nhúng của trang) |
 | AnimeHay | `animehay/` | animehay16.site | Anime Vietsub, hoạt hình Trung Quốc |
 | Douyin | `douyin/` | douyin.com | Video ngắn lướt dọc: trang 精选 và thể loại |
 | YouTube Shorts | `youtubeshorts/` | youtube.com | Video ngắn lướt dọc: hashtag, kênh, tìm kiếm chỉ ra Shorts |
@@ -44,6 +45,16 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
     trả `webview` kèm `embed` để app mở thẳng trang trình phát trong WKWebView (không dò m3u8). `watch.php` trả 403 nếu
     thiếu `Referer: https://qmhsex.app/` nên track gửi kèm header đó; trang phát dùng hls.js 1.5.20 + Artplayer, cần
     `ManagedMediaSource` (iOS 17.1+) mới giải được segment PNG — iOS cũ hơn có thể không phát được (giới hạn của site).
+
+- **Tu Tiên Hội** là tiện ích video cho `tutienhoi.com` (phim ngắn, truyện tranh động Trung Quốc có thuyết minh / phụ đề Việt):
+  - danh sách `/browse`, `/bang-xep-hang`, `/phim-phan`, `/phim-le`, `/phim-hoan-thanh`; Thể loại đọc từ `/categories`;
+    tìm kiếm `/tim-kiem/<từ khoá>` (tên Việt hoặc tên gốc tiếng Trung), trang kế theo `a[rel=next]`;
+  - chi tiết và mục lục đọc dữ liệu JSON trong `self.__next_f`: `movie`, `series_parts`, `episodes`;
+  - mỗi phim (hoặc mỗi phần) là **một video dài**, tập chỉ là mốc thời gian. Mục lục vẫn chia từng tập, link
+    `/xem-phim/<slug>/?ep=<n>` để trang mở đúng mốc; phim nhiều phần chia nhóm Phần 1, Phần 2…;
+  - phát: trang chỉ đưa playlist cho trình phát của mình và segment là ảnh PNG nên AVPlayer không phát được;
+    `track.js` trả `webview` kèm `embed` để mở thẳng trang xem (`#player` cuộn tới khung phim). Hết tập, video chạy
+    tiếp sang tập sau nhưng app vẫn ghi tập đã bấm.
 
 ## Tiện ích video ngắn
 

@@ -87,6 +87,18 @@
       "nsfw": false
     },
     {
+      "name": "Tu Tiên Hội",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/tutienhoi/tutienhoi.zip",
+      "version": 1,
+      "source": "https://tutienhoi.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/tutienhoi/icon.png",
+      "description": "Phim ngắn, truyện tranh động Trung Quốc thuyết minh / phụ đề Việt trên tutienhoi.com. Phát qua trình phát nhúng của trang",
+      "type": "video",
+      "nsfw": false
+    },
+    {
       "name": "AnimeHay",
       "author": "FreeBook",
       "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/animehay/animehay.zip",
