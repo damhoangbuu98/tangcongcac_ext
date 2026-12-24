@@ -57,6 +57,8 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
     `#player`, nên chỉ thấy trình phát. App dò link trang HTML này trước khi nhúng: trong webview dò (có handler
     `fbNetCapture`) trang tự chuyển tới địa chỉ lỗi để app thôi dò ngay, không chờ hết 20 giây. Hết tập, video chạy
     tiếp sang tập sau nhưng app vẫn ghi tập đã bấm.
+  - `track.js` kèm phụ đề SRT của phim (tiếng Việt trước, rồi tiếng Trung), giờ tính theo cả video dài. App iOS từ
+    1.3.1424 phủ nút và phụ đề của app lên phim nhúng; bản cũ hơn bỏ qua phụ đề này.
 
 ## Tiện ích video ngắn
 

@@ -40,12 +40,40 @@ function playerPage(watch) {
         + "<body><script>" + script + "</script></body></html>";
 }
 
+// SRT files of the film, Vietnamese first because the app shows the first one. Their times count from the start of
+// the long video, as the player's own clock does. No subtitles is not an error: the film still plays.
+function subtitles(watch) {
+    let list = null;
+    try {
+        let res = fetchPage(watch);
+        if (res.ok) list = readJson(pageData(res.text()), "\"subtitles\":[");
+    } catch (error) {
+    }
+    let tracks = (list || []).filter(function (item) {
+        return item && item.url;
+    }).map(function (item) {
+        return {
+            data: absoluteUrl(item.url),
+            type: String(item.format || "srt"),
+            label: String(item.label || ""),
+            language: String(item.lang || "")
+        };
+    });
+    function rank(track) {
+        return track.language.indexOf("vi") === 0 ? 0 : 1;
+    }
+    return tracks.sort(function (a, b) {
+        return rank(a) - rank(b);
+    });
+}
+
 function execute(data) {
     let watch = String(data || "").trim();
     if (!filmSlug(watch)) return Response.error("Thiếu link trang xem");
     return Response.success({
         type: "webview",
         data: JSON.stringify({ data: playerPage(watch), host: BASE_URL }),
-        host: BASE_URL
+        host: BASE_URL,
+        subtitles: subtitles(watch)
     });
 }
