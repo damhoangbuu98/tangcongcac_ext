@@ -1,7 +1,7 @@
 load('voice_list.js');
 
-var DEFAULT_BASE_URL = "https://tiktok-tts.weilnet.workers.dev";
-var DEFAULT_VOICE = "BV074_streaming";
+var DEFAULT_BASE_URL = "https://tranvanhung203-edge-tts-api.hf.space";
+var DEFAULT_VOICE = "giahuy";
 
 function execute(text, voice) {
     var cleanText = String(text || "").trim();
@@ -9,32 +9,29 @@ function execute(text, voice) {
 
     var base = resolveBaseUrl();
     var voiceId = resolveVoice(voice);
+    var url = base + "/tts?text=" + encodeURIComponent(cleanText) +
+        "&provider=zerotts" +
+        "&voiceid=" + encodeURIComponent(voiceId) +
+        "&format=mp3";
 
-    var res = fetch(base + "/api/generation", {
-        method: "POST",
-        headers: {
-            "Content-Type": "application/json",
-            "User-Agent": UserAgent.chrome()
-        },
-        body: JSON.stringify({
-            text: cleanText,
-            voice: voiceId
-        }),
-        timeout: 15000
+    var res = fetch(url, {
+        headers: { "User-Agent": UserAgent.chrome() },
+        timeout: 25000
     });
     if (!res.ok) {
-        return Response.error("TikTok TTS lỗi HTTP " + res.status);
+        return Response.error("ZeroTTS lỗi HTTP " + res.status);
     }
 
-    try {
-        var json = res.json();
-        if (json && json.success && json.data) {
-            return Response.success(json.data);
-        }
-        return Response.error("TikTok TTS lỗi: " + ((json && json.error) ? json.error : "không trả âm thanh"));
-    } catch (e) {
-        return Response.error("TikTok TTS giải mã JSON lỗi: " + e.message);
+    var ct = String(res.header("content-type") || "").toLowerCase();
+    if (ct && ct.indexOf("audio") === -1 && ct.indexOf("octet-stream") === -1) {
+        return Response.error("ZeroTTS không trả âm thanh (" + ct + ")");
     }
+
+    var b64 = res.base64();
+    if (!b64 || b64.length < 64) {
+        return Response.error("ZeroTTS trả âm thanh rỗng");
+    }
+    return Response.success(b64);
 }
 
 function resolveBaseUrl() {

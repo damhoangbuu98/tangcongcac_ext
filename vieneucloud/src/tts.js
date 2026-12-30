@@ -1,7 +1,7 @@
 load('voice_list.js');
 
 var DEFAULT_BASE_URL = "https://tranvanhung203-edge-tts-api.hf.space";
-var DEFAULT_VOICE = "Ngọc Huyền";
+var DEFAULT_VOICE = "Thiện Minh";
 
 function execute(text, voice) {
     var cleanText = String(text || "").trim();

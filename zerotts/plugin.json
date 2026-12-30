@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "name": "Edge TTS",
+    "name": "ZeroTTS Việt",
     "author": "FreeBook",
-    "version": 2,
+    "version": 1,
     "source": "https://tranvanhung203-edge-tts-api.hf.space",
-    "description": "Đọc truyện tiếng Việt miễn phí bằng giọng Neural Microsoft Edge (Hoài My nữ, Nam Minh nam).",
+    "description": "Đọc truyện tiếng Việt miễn phí với 14 giọng ZeroTTS (Bảo Trang, Gia Huy, Kim Oanh, Hữu Đức, Mai Chi…), không trùng giọng sẵn có.",
     "locale": "vi",
     "language": "javascript",
     "type": "tts",
@@ -16,11 +16,11 @@
   },
   "config": {
     "preload_size": 3,
-    "max_length": 600,
+    "max_length": 250,
     "required_api_key": false,
     "support_url": "",
     "BASE_URL": {
-      "title": "Địa chỉ máy chủ Edge TTS API",
+      "title": "Địa chỉ máy chủ ZeroTTS API",
       "mode": "input",
       "format": "text",
       "default": "https://tranvanhung203-edge-tts-api.hf.space"

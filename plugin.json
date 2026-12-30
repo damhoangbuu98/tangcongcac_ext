@@ -291,18 +291,6 @@
       "nsfw": false
     },
     {
-      "name": "Google Translate TTS",
-      "author": "FreeBook",
-      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/googletts/googletts.zip",
-      "version": 2,
-      "source": "https://translate.google.com",
-      "locale": "vi",
-      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/googletts/icon.png",
-      "description": "Đọc truyện tiếng Việt miễn phí bằng giọng Google Dịch.",
-      "type": "tts",
-      "nsfw": false
-    },
-    {
       "name": "KKPhim",
       "author": "FreeBook",
       "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/kkphim/kkphim.zip",
@@ -423,38 +411,26 @@
       "nsfw": false
     },
     {
-      "name": "Edge TTS",
-      "author": "FreeBook",
-      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/edgetts/edgetts.zip",
-      "version": 2,
-      "source": "https://tranvanhung203-edge-tts-api.hf.space",
-      "locale": "vi",
-      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/edgetts/icon.png",
-      "description": "Đọc truyện tiếng Việt miễn phí bằng giọng Neural Microsoft Edge (Hoài My nữ, Nam Minh nam).",
-      "type": "tts",
-      "nsfw": false
-    },
-    {
       "name": "VieNeu Cloud TTS",
       "author": "FreeBook",
       "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/vieneucloud/vieneucloud.zip",
-      "version": 1,
+      "version": 2,
       "source": "https://tranvanhung203-edge-tts-api.hf.space",
       "locale": "vi",
       "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/vieneucloud/icon.png",
-      "description": "Đọc truyện tiếng Việt miễn phí qua đám mây với 25 giọng VieNeu (Bắc, Trung, Nam) không cần cài đặt máy chủ nội bộ.",
+      "description": "Đọc truyện tiếng Việt miễn phí qua đám mây với 15 giọng VieNeu mở rộng (Bắc, Trung, Nam), không trùng giọng sẵn có.",
       "type": "tts",
       "nsfw": false
     },
     {
-      "name": "TikTok TTS",
+      "name": "ZeroTTS Việt",
       "author": "FreeBook",
-      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/tiktoktts/tiktoktts.zip",
-      "version": 2,
-      "source": "https://tiktok-tts.weilnet.workers.dev",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/zerotts/zerotts.zip",
+      "version": 1,
+      "source": "https://tranvanhung203-edge-tts-api.hf.space",
       "locale": "vi",
-      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/tiktoktts/icon.png",
-      "description": "Đọc truyện tiếng Việt miễn phí bằng giọng TikTok (Nữ / Nam), không phụ thuộc máy chủ ngoài.",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/zerotts/icon.png",
+      "description": "Đọc truyện tiếng Việt miễn phí với 14 giọng ZeroTTS (Bảo Trang, Gia Huy, Kim Oanh, Hữu Đức, Mai Chi…), không trùng giọng sẵn có.",
       "type": "tts",
       "nsfw": false
     }

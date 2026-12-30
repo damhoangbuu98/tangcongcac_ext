@@ -34,7 +34,6 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | Tuổi Trẻ | `tuoitre/` | tuoitre.vn | Tin tức: tin mới, thời sự, kinh doanh, công nghệ |
 | Wattpad | `wattpad/` | wattpad.com | Truyện chữ: ngôn tình, tiên hiệp, xuyên không, quốc tế |
 | Wiki & Hán-Việt | `wikihv/` | vi.wikipedia.org | Công cụ AI: tra Wikipedia và từ điển Hán-Việt |
-| Google Translate TTS | `googletts/` | translate.google.com | TTS: đọc giọng Google Dịch tiếng Việt |
 | KKPhim | `kkphim/` | phimapi.com | Video: phim bộ, phim lẻ, hoạt hình (Vietsub / Thuyết minh, HLS) |
 | WEBTOON | `webtoon/` | webtoons.com | Truyện tranh: Originals, thể loại, mục lục nhiều trang |
 | Dân Trí | `dantri/` | dantri.com.vn | Tin tức: tin mới, thời sự, kinh doanh, sức mạnh số |
@@ -45,9 +44,8 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | ReadNovelFull | `readnovelfull/` | readnovelfull.com | Truyện chữ: tiên hiệp, huyền huyễn, light novel tiếng Anh |
 | Bangumi Name | `banguminame/` | bgm.tv | Nguồn Name: lấy tên nhân vật từ Bangumi dịch Hán-Việt |
 | Thời tiết, Tỉ giá & GitHub | `devwebtool/` | open-meteo.com | Công cụ AI: dự báo thời tiết, tỉ giá ngoại tệ, tra GitHub |
-| Edge TTS | `edgetts/` | tranvanhung203-edge-tts-api.hf.space | TTS: giọng Neural Microsoft Edge tiếng Việt (Hoài My, Nam Minh) |
-| VieNeu Cloud TTS | `vieneucloud/` | tranvanhung203-edge-tts-api.hf.space | TTS: 25 giọng tiếng Việt VieNeu chạy đám mây miễn phí |
-| TikTok TTS | `tiktoktts/` | tiktok-tts.weilnet.workers.dev | TTS: giọng TikTok tiếng Việt (Nữ / Nam) |
+| VieNeu Cloud TTS | `vieneucloud/` | tranvanhung203-edge-tts-api.hf.space | TTS: 15 giọng tiếng Việt VieNeu mở rộng chạy đám mây |
+| ZeroTTS Việt | `zerotts/` | tranvanhung203-edge-tts-api.hf.space | TTS: 14 giọng tiếng Việt ZeroTTS (Bảo Trang, Gia Huy, Kim Oanh…) |
 
 Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài (cùng nội dung).
 
@@ -219,7 +217,6 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
 - **Wiki & Hán-Việt** (`wikihv/`, loại `tool`): gồm `wiki_search`, `wiki_read` (Wikipedia `vi` / `en` / `zh`) và `hanviet_lookup` (tra chữ Hán / từ ghép trên `hvdic.thivien.net` và `vi.wiktionary.org`).
 - **Thời tiết, Tỉ giá & GitHub** (`devwebtool/`, loại `tool`): gồm `weather_forecast` (Open-Meteo 5 ngày), `exchange_rate` (Open ER-API) và `github_repo` (tìm repo hoặc đọc README qua `api.github.com`).
 - **Bangumi Name** (`banguminame/`, loại `name`): tìm tác phẩm trên `api.bgm.tv`, lấy nhân vật chính/phụ và tự chuyển qua `Qt.translate(..., "vi")` thành gói `Trung=Việt`.
-- **Google Translate TTS** (`googletts/`, loại `tts`): giọng đọc Tiếng Việt qua `translate_tts` kèm dự phòng `batchexecute`.
 
 ## Tiện ích bổ sung đợt 2 (phim, truyện, báo, diễn đàn, sách nói)
 
@@ -230,9 +227,8 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
 - **LibriVox** (`librivox/`, `audio`): đọc JSON `extended=1` lấy thẳng danh sách chương MP3 trên Archive.org.
 - **ReadNovelFull** (`readnovelfull/`, `novel`): đọc mục lục đầy đủ qua `/ajax/chapter-archive?novelId=...` và nội dung `#chr-content`.
 
-## Tiện ích TTS tiếng Việt miễn phí bổ sung
+## Tiện ích TTS tiếng Việt miễn phí (không trùng giọng repo tham khảo)
 
-- **Edge TTS** (`edgetts/`): giọng Neural Microsoft Edge tiếng Việt (`vi-VN-HoaiMyNeural`, `vi-VN-NamMinhNeural`) qua API miễn phí (đổi được `BASE_URL`).
-- **VieNeu Cloud TTS** (`vieneucloud/`): 25 giọng tiếng Việt tự nhiên (Bắc, Trung, Nam) chạy qua đám mây, không cần cài server nội bộ (đổi được `BASE_URL`).
-- **TikTok TTS** (`tiktoktts/`): giọng TikTok Tiếng Việt Nữ/Nam (`BV074_streaming`, `BV075_streaming`) qua worker công khai.
+- **VieNeu Cloud TTS** (`vieneucloud/`): 15 giọng tiếng Việt VieNeu mở rộng (Bắc, Trung, Nam) chạy qua đám mây (đổi được `BASE_URL`).
+- **ZeroTTS Việt** (`zerotts/`): 14 giọng tiếng Việt ZeroTTS (Bảo Trang, Gia Huy, Kim Oanh, Hữu Đức, Mai Chi, Quang Minh, Tiến Đạt, Chị Thắm, Quang Vinh…).
 
