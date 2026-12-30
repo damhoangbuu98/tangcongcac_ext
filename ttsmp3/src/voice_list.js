@@ -1,0 +1,21 @@
+var VOICES = [
+    { id: "Zhiyu", name: "Tiếng Trung Phổ thông - Zhiyu (Nữ)", language: "zh-CN" },
+    { id: "Hiujin", name: "Tiếng Quảng Đông - Hiujin (Nữ)", language: "zh-HK" },
+    { id: "Joanna", name: "English (US) - Joanna (Female)", language: "en-US" },
+    { id: "Matthew", name: "English (US) - Matthew (Male)", language: "en-US" },
+    { id: "Salli", name: "English (US) - Salli (Female)", language: "en-US" },
+    { id: "Joey", name: "English (US) - Joey (Male)", language: "en-US" },
+    { id: "Amy", name: "English (UK) - Amy (Female)", language: "en-GB" },
+    { id: "Brian", name: "English (UK) - Brian (Male)", language: "en-GB" },
+    { id: "Emma", name: "English (UK) - Emma (Female)", language: "en-GB" },
+    { id: "Russell", name: "English (AU) - Russell (Male)", language: "en-AU" },
+    { id: "Nicole", name: "English (AU) - Nicole (Female)", language: "en-AU" },
+    { id: "Mizuki", name: "Tiếng Nhật - Mizuki (Nữ)", language: "ja-JP" },
+    { id: "Takumi", name: "Tiếng Nhật - Takumi (Nam)", language: "ja-JP" },
+    { id: "Seoyeon", name: "Tiếng Hàn - Seoyeon (Nữ)", language: "ko-KR" },
+    { id: "Lea", name: "Tiếng Pháp - Léa (Nữ)", language: "fr-FR" },
+    { id: "Mathieu", name: "Tiếng Pháp - Mathieu (Nam)", language: "fr-FR" },
+    { id: "Vicki", name: "Tiếng Đức - Vicki (Nữ)", language: "de-DE" },
+    { id: "Hans", name: "Tiếng Đức - Hans (Nam)", language: "de-DE" },
+    { id: "Lucia", name: "Tiếng Tây Ban Nha - Lucia (Nữ)", language: "es-ES" }
+];

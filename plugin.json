@@ -421,6 +421,66 @@
       "description": "Công cụ cho Trợ lý AI: xem thời tiết theo thành phố, quy đổi tỉ giá ngoại tệ và tra cứu kho GitHub.",
       "type": "tool",
       "nsfw": false
+    },
+    {
+      "name": "Edge TTS",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/edgetts/edgetts.zip",
+      "version": 1,
+      "source": "https://tranvanhung203-edge-tts-api.hf.space",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/edgetts/icon.png",
+      "description": "Đọc truyện miễn phí bằng giọng Neural của Microsoft Edge (Hoài My, Nam Minh, Tiếng Trung, Anh, Nhật, Hàn…).",
+      "type": "tts",
+      "nsfw": false
+    },
+    {
+      "name": "VieNeu Cloud TTS",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/vieneucloud/vieneucloud.zip",
+      "version": 1,
+      "source": "https://tranvanhung203-edge-tts-api.hf.space",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/vieneucloud/icon.png",
+      "description": "Đọc truyện tiếng Việt miễn phí qua đám mây với 25 giọng VieNeu (Bắc, Trung, Nam) không cần cài đặt máy chủ nội bộ.",
+      "type": "tts",
+      "nsfw": false
+    },
+    {
+      "name": "TikTok TTS",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/tiktoktts/tiktoktts.zip",
+      "version": 1,
+      "source": "https://tiktok-tts.weilnet.workers.dev",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/tiktoktts/icon.png",
+      "description": "Đọc truyện miễn phí bằng giọng TikTok (Tiếng Việt Nữ/Nam, Tiếng Anh, Nhật, Hàn, Pháp, Đức, nhân vật…), không phụ thuộc máy chủ ngoài.",
+      "type": "tts",
+      "nsfw": false
+    },
+    {
+      "name": "TTSMP3 Polly",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/ttsmp3/ttsmp3.zip",
+      "version": 1,
+      "source": "https://ttsmp3.com",
+      "locale": "en",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/ttsmp3/icon.png",
+      "description": "Đọc truyện miễn phí bằng giọng Amazon Polly qua TTSMP3 (Tiếng Trung, Quảng Đông, Anh, Nhật, Hàn, Pháp, Đức, Tây Ban Nha; giới hạn 3.000 ký tự/ngày).",
+      "type": "tts",
+      "nsfw": false
+    },
+    {
+      "name": "Baidu Translate TTS",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/baidutts/baidutts.zip",
+      "version": 1,
+      "source": "https://fanyi.baidu.com",
+      "locale": "zh",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/baidutts/icon.png",
+      "description": "Đọc truyện miễn phí bằng giọng Baidu Dịch (Tiếng Trung, Anh, Nhật, Hàn, Thái, Pháp, Đức, Nga…), hỗ trợ chỉnh tốc độ.",
+      "type": "tts",
+      "nsfw": false
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "name": "VieNeu Cloud TTS",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://tranvanhung203-edge-tts-api.hf.space",
+    "description": "Đọc truyện tiếng Việt miễn phí qua đám mây với 25 giọng VieNeu (Bắc, Trung, Nam) không cần cài đặt máy chủ nội bộ.",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "tts",
+    "nsfw": false
+  },
+  "script": {
+    "voice": "voice.js",
+    "tts": "tts.js"
+  },
+  "config": {
+    "preload_size": 3,
+    "max_length": 400,
+    "required_api_key": false,
+    "support_url": "",
+    "BASE_URL": {
+      "title": "Địa chỉ máy chủ VieNeu Cloud API",
+      "mode": "input",
+      "format": "text",
+      "default": "https://tranvanhung203-edge-tts-api.hf.space"
+    }
+  }
+}

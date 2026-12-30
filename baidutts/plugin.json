@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "name": "Baidu Translate TTS",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://fanyi.baidu.com",
+    "description": "Đọc truyện miễn phí bằng giọng Baidu Dịch (Tiếng Trung, Anh, Nhật, Hàn, Thái, Pháp, Đức, Nga…), hỗ trợ chỉnh tốc độ.",
+    "locale": "zh",
+    "language": "javascript",
+    "type": "tts",
+    "nsfw": false
+  },
+  "script": {
+    "voice": "voice.js",
+    "tts": "tts.js"
+  },
+  "config": {
+    "preload_size": 3,
+    "max_length": 200,
+    "required_api_key": false,
+    "support_url": "",
+    "SPEED": {
+      "title": "Tốc độ đọc Baidu (1–7, mặc định 3)",
+      "mode": "input",
+      "format": "text",
+      "default": "3"
+    }
+  }
+}

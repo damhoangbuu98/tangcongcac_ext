@@ -45,6 +45,11 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | ReadNovelFull | `readnovelfull/` | readnovelfull.com | Truyện chữ: tiên hiệp, huyền huyễn, light novel tiếng Anh |
 | Bangumi Name | `banguminame/` | bgm.tv | Nguồn Name: lấy tên nhân vật từ Bangumi dịch Hán-Việt |
 | Thời tiết, Tỉ giá & GitHub | `devwebtool/` | open-meteo.com | Công cụ AI: dự báo thời tiết, tỉ giá ngoại tệ, tra GitHub |
+| Edge TTS | `edgetts/` | tranvanhung203-edge-tts-api.hf.space | TTS: giọng Neural Microsoft Edge (Việt, Trung, Anh, Nhật, Hàn) |
+| VieNeu Cloud TTS | `vieneucloud/` | tranvanhung203-edge-tts-api.hf.space | TTS: 25 giọng tiếng Việt VieNeu chạy đám mây miễn phí |
+| TikTok TTS | `tiktoktts/` | tiktok-tts.weilnet.workers.dev | TTS: giọng TikTok Việt/Anh/Nhật/Hàn/nhân vật |
+| TTSMP3 Polly | `ttsmp3/` | ttsmp3.com | TTS: giọng Amazon Polly (Trung, Anh, Nhật, Hàn, Pháp, Đức) |
+| Baidu Translate TTS | `baidutts/` | fanyi.baidu.com | TTS: giọng Baidu Dịch (Trung, Anh, Nhật, Hàn, Thái, Nga…) |
 
 Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài (cùng nội dung).
 
@@ -226,4 +231,12 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
 - **DEV Community** (`devto/`, `news`) & **Hacker News** (`hackernews/`, `forum`): API JSON chính thức, đọc bài + cây bình luận lồng nhau.
 - **LibriVox** (`librivox/`, `audio`): đọc JSON `extended=1` lấy thẳng danh sách chương MP3 trên Archive.org.
 - **ReadNovelFull** (`readnovelfull/`, `novel`): đọc mục lục đầy đủ qua `/ajax/chapter-archive?novelId=...` và nội dung `#chr-content`.
+
+## Tiện ích TTS miễn phí bổ sung
+
+- **Edge TTS** (`edgetts/`): giọng Neural Microsoft Edge (`vi-VN-HoaiMyNeural`, `vi-VN-NamMinhNeural`, Trung, Anh, Nhật, Hàn) qua API miễn phí (đổi được `BASE_URL`).
+- **VieNeu Cloud TTS** (`vieneucloud/`): 25 giọng tiếng Việt tự nhiên (Bắc, Trung, Nam) chạy qua đám mây, không cần cài server nội bộ (đổi được `BASE_URL`).
+- **TikTok TTS** (`tiktoktts/`): giọng TikTok Tiếng Việt Nữ/Nam (`BV074_streaming`, `BV075_streaming`) cùng Anh, Nhật, Hàn, Pháp, Đức và giọng nhân vật qua worker công khai.
+- **TTSMP3 Polly** (`ttsmp3/`): giọng Amazon Polly qua `ttsmp3.com` (Trung Phổ thông `Zhiyu`, Quảng Đông `Hiujin`, Anh, Nhật, Hàn, Pháp, Đức, Tây Ban Nha; giới hạn 3.000 ký tự/ngày).
+- **Baidu Translate TTS** (`baidutts/`): đọc nhanh văn bản Trung, Anh, Nhật, Hàn, Thái, Pháp, Đức, Nga qua `fanyi.baidu.com/gettts`, hỗ trợ chỉnh tốc độ `SPEED`.
 
