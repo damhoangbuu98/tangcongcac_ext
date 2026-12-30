@@ -414,11 +414,11 @@
       "name": "VieNeu Cloud TTS",
       "author": "FreeBook",
       "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/vieneucloud/vieneucloud.zip",
-      "version": 2,
+      "version": 3,
       "source": "https://tranvanhung203-edge-tts-api.hf.space",
       "locale": "vi",
       "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/vieneucloud/icon.png",
-      "description": "Đọc truyện tiếng Việt miễn phí qua đám mây với 15 giọng VieNeu mở rộng (Bắc, Trung, Nam), không trùng giọng sẵn có.",
+      "description": "Đọc truyện tiếng Việt miễn phí qua đám mây với 25 giọng VieNeu (Bắc, Trung, Nam) không cần cài đặt máy chủ nội bộ.",
       "type": "tts",
       "nsfw": false
     },

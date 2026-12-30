@@ -44,7 +44,7 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | ReadNovelFull | `readnovelfull/` | readnovelfull.com | Truyện chữ: tiên hiệp, huyền huyễn, light novel tiếng Anh |
 | Bangumi Name | `banguminame/` | bgm.tv | Nguồn Name: lấy tên nhân vật từ Bangumi dịch Hán-Việt |
 | Thời tiết, Tỉ giá & GitHub | `devwebtool/` | open-meteo.com | Công cụ AI: dự báo thời tiết, tỉ giá ngoại tệ, tra GitHub |
-| VieNeu Cloud TTS | `vieneucloud/` | tranvanhung203-edge-tts-api.hf.space | TTS: 15 giọng tiếng Việt VieNeu mở rộng chạy đám mây |
+| VieNeu Cloud TTS | `vieneucloud/` | tranvanhung203-edge-tts-api.hf.space | TTS: 25 giọng tiếng Việt VieNeu chạy đám mây miễn phí |
 | ZeroTTS Việt | `zerotts/` | tranvanhung203-edge-tts-api.hf.space | TTS: 14 giọng tiếng Việt ZeroTTS (Bảo Trang, Gia Huy, Kim Oanh…) |
 
 Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài (cùng nội dung).
@@ -229,6 +229,6 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
 
 ## Tiện ích TTS tiếng Việt miễn phí (không trùng giọng repo tham khảo)
 
-- **VieNeu Cloud TTS** (`vieneucloud/`): 15 giọng tiếng Việt VieNeu mở rộng (Bắc, Trung, Nam) chạy qua đám mây (đổi được `BASE_URL`).
+- **VieNeu Cloud TTS** (`vieneucloud/`): 25 giọng tiếng Việt VieNeu (Bắc, Trung, Nam) chạy qua đám mây (đổi được `BASE_URL`).
 - **ZeroTTS Việt** (`zerotts/`): 14 giọng tiếng Việt ZeroTTS (Bảo Trang, Gia Huy, Kim Oanh, Hữu Đức, Mai Chi, Quang Minh, Tiến Đạt, Chị Thắm, Quang Vinh…).
 

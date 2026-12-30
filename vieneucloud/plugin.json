@@ -2,9 +2,9 @@
   "metadata": {
     "name": "VieNeu Cloud TTS",
     "author": "FreeBook",
-    "version": 2,
+    "version": 3,
     "source": "https://tranvanhung203-edge-tts-api.hf.space",
-    "description": "Đọc truyện tiếng Việt miễn phí qua đám mây với 15 giọng VieNeu mở rộng (Bắc, Trung, Nam), không trùng giọng sẵn có.",
+    "description": "Đọc truyện tiếng Việt miễn phí qua đám mây với 25 giọng VieNeu (Bắc, Trung, Nam) không cần cài đặt máy chủ nội bộ.",
     "locale": "vi",
     "language": "javascript",
     "type": "tts",
