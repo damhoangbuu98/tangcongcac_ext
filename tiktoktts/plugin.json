@@ -2,9 +2,9 @@
   "metadata": {
     "name": "TikTok TTS",
     "author": "FreeBook",
-    "version": 1,
+    "version": 2,
     "source": "https://tiktok-tts.weilnet.workers.dev",
-    "description": "Đọc truyện miễn phí bằng giọng TikTok (Tiếng Việt Nữ/Nam, Tiếng Anh, Nhật, Hàn, Pháp, Đức, nhân vật…), không phụ thuộc máy chủ ngoài.",
+    "description": "Đọc truyện tiếng Việt miễn phí bằng giọng TikTok (Nữ / Nam), không phụ thuộc máy chủ ngoài.",
     "locale": "vi",
     "language": "javascript",
     "type": "tts",

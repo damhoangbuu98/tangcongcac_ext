@@ -2,9 +2,9 @@
   "metadata": {
     "name": "Edge TTS",
     "author": "FreeBook",
-    "version": 1,
+    "version": 2,
     "source": "https://tranvanhung203-edge-tts-api.hf.space",
-    "description": "Đọc truyện miễn phí bằng giọng Neural của Microsoft Edge (Hoài My, Nam Minh, Tiếng Trung, Anh, Nhật, Hàn…).",
+    "description": "Đọc truyện tiếng Việt miễn phí bằng giọng Neural Microsoft Edge (Hoài My nữ, Nam Minh nam).",
     "locale": "vi",
     "language": "javascript",
     "type": "tts",

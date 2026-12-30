@@ -2,9 +2,9 @@
   "metadata": {
     "name": "Google Translate TTS",
     "author": "FreeBook",
-    "version": 1,
+    "version": 2,
     "source": "https://translate.google.com",
-    "description": "Đọc truyện bằng giọng Google Dịch (hỗ trợ Tiếng Việt, Tiếng Trung, Tiếng Anh, Nhật, Hàn…)",
+    "description": "Đọc truyện tiếng Việt miễn phí bằng giọng Google Dịch.",
     "locale": "vi",
     "language": "javascript",
     "type": "tts",
