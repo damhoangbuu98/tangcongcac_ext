@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Apple Podcasts",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://podcasts.apple.com",
+    "regexp": "(https?://)?podcasts\\.apple\\.com/([a-z]{2}/)?podcast/([^/]+/)?id\\d+([?#].*)?",
+    "description": "Nghe Podcast, sách nói, radio trên Apple Podcasts (Việt Nam & quốc tế): BXH, chủ đề, tìm kiếm và phát trực tiếp qua RSS",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "audio",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "COUNTRY": {
+      "title": "Quốc gia mặc định",
+      "mode": "select",
+      "format": "single",
+      "values": ["Việt Nam (vn)", "Hoa Kỳ (us)", "Nhật Bản (jp)", "Trung Quốc (cn)"],
+      "default": "Việt Nam (vn)"
+    }
+  }
+}

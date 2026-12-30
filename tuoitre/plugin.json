@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "name": "Tuổi Trẻ",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://tuoitre.vn",
+    "regexp": "^(https?://)?(www\\.)?tuoitre\\.vn/[a-z0-9-]+-\\d+\\.htm([?#].*)?$",
+    "description": "Đọc báo Tuổi Trẻ Online theo chuyên mục: tin mới nhất, thời sự, kinh doanh, công nghệ, tìm kiếm bài viết",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "news",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "search": "search.js",
+    "article": "article.js"
+  }
+}

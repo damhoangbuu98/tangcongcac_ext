@@ -1,6 +1,6 @@
 # tangcongcac_ext
 
-Kho tiện ích video, âm thanh và dịch cho FreeBook.
+Kho tiện ích đa dạng (video, âm thanh, truyện tranh, truyện chữ, tin tức, diễn đàn, dịch, TTS và công cụ AI) cho FreeBook.
 
 Thêm kho trong app bằng link:
 
@@ -8,25 +8,33 @@ Thêm kho trong app bằng link:
 https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 ```
 
-| Tiện ích | Thư mục | Nguồn | Nội dung |
+| Tiện ích | Thư mục | Nguồn | Loại / Nội dung |
 |---|---|---|---|
-| MissAV | `missav/` | missav.ai | 18+ |
-| 123AV | `123av/` | 123av.com | 18+ |
-| xHamster | `xhamster/` | xhamster.com | 18+ |
-| xHamster Shorts | `xhamstershorts/` | xhamster.com | NSFW, chỉ video ngắn lướt dọc |
-| Pornhub | `pornhub/` | pornhub.com | 18+ |
-| QMHSEX | `qmhsex/` | qmhsex.app | 18+ (phát qua trình phát nhúng của trang) |
-| xNhau | `xnhauvn/` | xnhauvn.com | 18+ (phát mp4 trực tiếp) |
-| YanHH3D | `yanhh3d/` | yanhh3d.plus | Hoạt hình Trung Quốc |
-| Tu Tiên Hội | `tutienhoi/` | tutienhoi.com | Phim ngắn, truyện tranh động Trung Quốc (phát qua trình phát nhúng của trang) |
-| AnimeHay | `animehay/` | animehay16.site | Anime Vietsub, hoạt hình Trung Quốc |
+| MissAV | `missav/` | missav.ai | Video (18+) |
+| 123AV | `123av/` | 123av.com | Video (18+) |
+| xHamster | `xhamster/` | xhamster.com | Video (18+) |
+| xHamster Shorts | `xhamstershorts/` | xhamster.com | Video ngắn lướt dọc (NSFW) |
+| Pornhub | `pornhub/` | pornhub.com | Video (18+) |
+| QMHSEX | `qmhsex/` | qmhsex.app | Video (18+, trình phát nhúng) |
+| xNhau | `xnhauvn/` | xnhauvn.com | Video (18+, mp4 trực tiếp) |
+| YanHH3D | `yanhh3d/` | yanhh3d.plus | Video: hoạt hình Trung Quốc |
+| Tu Tiên Hội | `tutienhoi/` | tutienhoi.com | Video: phim ngắn, truyện tranh động |
+| AnimeHay | `animehay/` | animehay16.site | Video: anime Vietsub, hoạt hình Trung Quốc |
 | Douyin | `douyin/` | douyin.com | Video ngắn lướt dọc: trang 精选 và thể loại |
-| YouTube Shorts | `youtubeshorts/` | youtube.com | Video ngắn lướt dọc: hashtag, kênh, tìm kiếm chỉ ra Shorts |
+| YouTube Shorts | `youtubeshorts/` | youtube.com | Video ngắn lướt dọc: hashtag, kênh, tìm kiếm |
 | Zing MP3 | `zingmp3/` | zingmp3.vn | Âm thanh: nhạc 128 kbps, lời bài hát, bài gợi ý |
 | NhacCuaTui | `nhaccuatui/` | nhaccuatui.com | Âm thanh: nhạc tới 320 kbps, lời bài hát, bài gợi ý |
+| Apple Podcasts | `applepodcasts/` | podcasts.apple.com | Âm thanh: Podcast, sách nói, radio qua RSS trực tiếp |
 | Chế độ AI Google | `googleaimode/` | google.com | Dịch: Chế độ AI của Google Search, prompt sửa được |
 | ChatGPT Web | `chatgptweb/` | chatgpt.com | Dịch: ChatGPT trên web, prompt sửa được |
-| Thiên Địa | `thiendia/` | thiendia8.cc | Diễn đàn (NSFW): box, bài mới, chủ đề nhiều trang, tìm chủ đề |
+| Thiên Địa | `thiendia/` | thiendia8.cc | Diễn đàn (NSFW): box, bài mới, chủ đề nhiều trang |
+| Tinh Tế | `tinhte/` | tinhte.vn | Diễn đàn: công nghệ, AI, điện thoại, xe, bình luận |
+| MangaDex | `mangadex/` | mangadex.org | Truyện tranh: đa ngôn ngữ (Tiếng Việt / Anh), gợi ý |
+| TruyenQQ | `truyenqq/` | truyenqqko.com | Truyện tranh: tiếng Việt, BXH, thể loại, tìm kiếm |
+| Tuổi Trẻ | `tuoitre/` | tuoitre.vn | Tin tức: tin mới, thời sự, kinh doanh, công nghệ |
+| Wattpad | `wattpad/` | wattpad.com | Truyện chữ: ngôn tình, tiên hiệp, xuyên không, quốc tế |
+| Wiki & Hán-Việt | `wikihv/` | vi.wikipedia.org | Công cụ AI: tra Wikipedia và từ điển Hán-Việt |
+| Google Translate TTS | `googletts/` | translate.google.com | TTS: đọc giọng Google Dịch đa ngôn ngữ |
 
 Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài (cùng nội dung).
 
@@ -164,3 +172,37 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
   - Tên miền: mặc định `https://thiendia8.cc` (chỉ tên miền này sống), đổi được ở Cấu hình tiện ích (`DOMAIN`, dạng nhập).
   - Ngoài phạm vi: trình đọc truyện Hentai riêng (`/truyen/<id>/<chương>`), trang Hẹn Hò (báo lỗi nói rõ khi mở bằng
     `list.js`), Game / Reels / Xổ Số.
+- **Tinh Tế** là tiện ích diễn đàn công nghệ (loại `forum`, không NSFW) cho `tinhte.vn`:
+  - đọc qua API JSON nội bộ (`appforo/index.php`), token `ott` tự trích từ trang chủ và lưu tạm trong `cacheStorage`;
+  - hỗ trợ Mới nhất (`threads/recent`), Thủ thuật (`tags/2562`), danh sách toàn bộ box/forum (`forums/`), tìm kiếm (`POST search/threads` rồi hydrate) và đọc chủ đề + bình luận nhiều trang kèm ảnh đính kèm.
+
+## Tiện ích truyện tranh
+
+- **MangaDex** (`mangadex/`): gọi trực tiếp API công khai `api.mangadex.org` (không Cloudflare):
+  - cấu hình chọn ngôn ngữ chương (`vi`, `en`, `vi+en`, `Tất cả`), chất lượng ảnh (`data` / `data-saver`) và tuỳ chọn hiện NSFW;
+  - mục lục xếp xuôi theo `volume` / `chapter`, tự lọc chương trỏ link ngoài không có ảnh.
+- **TruyenQQ** (`truyenqq/`): đọc HTML từ `truyenqqko.com` (đổi domain được ở Cấu hình `DOMAIN`):
+  - trang nguồn, 50+ thể loại, tìm kiếm AJAX (`POST /frontend/search/search`), chi tiết, mục lục đảo xuôi;
+  - bỏ ảnh banner quảng cáo `.page-chapter-banner`, gửi kèm `Referer` cho CDN ảnh.
+
+## Tiện ích truyện chữ
+
+- **Wattpad** (`wattpad/`): gọi API `api/v3/stories` và `apiv2/storytext`:
+  - tab truyện Việt nổi bật, mới cập nhật, các thể loại phổ biến (ngôn tình, tiên hiệp, xuyên không, trinh thám…), tìm kiếm, chi tiết và toàn bộ danh sách chương.
+
+## Tiện ích tin tức
+
+- **Tuổi Trẻ** (`tuoitre/`): đọc báo `tuoitre.vn`:
+  - 14 chuyên mục trang nguồn, phân trang qua `/timeline/<zoneId>/trang-<p>.htm`, tìm kiếm qua `/api/search-news.htm`;
+  - bài viết giữ đoạn mở đầu, ảnh + chú thích `<figure>`, video, loại bỏ hộp tin liên quan / quảng cáo.
+
+## Tiện ích podcast (âm thanh)
+
+- **Apple Podcasts** (`applepodcasts/`): dùng iTunes Search / Top Podcasts JSON + RSS XML gốc của podcast:
+  - BXH theo quốc gia (`vn` / `us` / `jp` / `cn`), chủ đề, tìm kiếm, mục lục các tập lấy từ `<item><enclosure>`, phát MP3/M4A trực tiếp không hết hạn link.
+
+## Công cụ cho Trợ lý AI & TTS
+
+- **Wiki & Hán-Việt** (`wikihv/`, loại `tool`): gồm `wiki_search`, `wiki_read` (Wikipedia `vi` / `en` / `zh`) và `hanviet_lookup` (tra chữ Hán / từ ghép trên `hvdic.thivien.net` và `vi.wiktionary.org`).
+- **Google Translate TTS** (`googletts/`, loại `tts`): danh sách 10 ngôn ngữ phổ biến (Việt, Trung, Anh, Nhật, Hàn…), tổng hợp MP3 base64 qua `translate_tts` kèm dự phòng `batchexecute`.
+

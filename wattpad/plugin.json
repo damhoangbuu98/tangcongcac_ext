@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Wattpad",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://www.wattpad.com",
+    "regexp": "(https?://)?(www\\.)?wattpad\\.com/(story/)?\\d+([^/?#]*)?",
+    "description": "Đọc truyện chữ trên Wattpad (Tiếng Việt & quốc tế): ngôn tình, tiên hiệp, xuyên không, trinh thám, tìm kiếm và mục lục đầy đủ",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "novel",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "name": "Wiki & Hán-Việt",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://vi.wikipedia.org",
+    "description": "Công cụ cho Trợ lý AI tra cứu Wikipedia (Việt/Anh/Trung) và từ điển Hán-Việt Thi Viện / Wiktionary",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "tool",
+    "nsfw": false
+  },
+  "needs": ["network"],
+  "tools": [
+    {
+      "name": "wiki_search",
+      "title": "Tìm trên Wikipedia",
+      "description": "Tìm bài viết bách khoa trên Wikipedia. Trả danh sách tiêu đề, link và tóm tắt ngắn.",
+      "script": "wiki_search.js",
+      "timeout": 30,
+      "input": {
+        "query": { "type": "string", "description": "Từ khoá cần tìm", "required": true },
+        "lang": { "type": "choice", "description": "Ngôn ngữ Wikipedia (vi, en, zh)", "values": ["vi", "en", "zh"], "required": false }
+      }
+    },
+    {
+      "name": "wiki_read",
+      "title": "Đọc bài Wikipedia",
+      "description": "Đọc nội dung chi tiết một bài Wikipedia đã tìm được hoặc theo tiêu đề.",
+      "script": "wiki_read.js",
+      "timeout": 30,
+      "input": {
+        "page": { "type": "result", "description": "id kết quả tìm Wikipedia hoặc URL bài viết", "required": true }
+      }
+    },
+    {
+      "name": "hanviet_lookup",
+      "title": "Tra từ điển Hán-Việt",
+      "description": "Tra âm Hán-Việt, bộ thủ, nghĩa chữ Hán hoặc từ ghép trên Thi Viện và Wiktionary.",
+      "script": "hanviet.js",
+      "timeout": 30,
+      "input": {
+        "word": { "type": "string", "description": "Chữ Hán hoặc từ tiếng Trung cần tra", "required": true }
+      }
+    }
+  ],
+  "config": {
+    "WIKI_LANG": {
+      "title": "Ngôn ngữ Wikipedia mặc định",
+      "mode": "select",
+      "format": "single",
+      "values": ["vi", "en", "zh"],
+      "default": "vi"
+    }
+  }
+}

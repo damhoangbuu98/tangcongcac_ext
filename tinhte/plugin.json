@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "name": "Tinh Tế",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://tinhte.vn",
+    "regexp": "^(https?://)?(www\\.)?tinhte\\.vn/(thread|forums)/[^\\s]+$",
+    "description": "Diễn đàn công nghệ Tinh Tế: bài viết mới, chuyên mục công nghệ, AI, điện thoại, máy tính, xe, tìm kiếm và bình luận nhiều trang",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "forum",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "author": "HuongMT",
-    "description": "Kho tiện ích video, âm thanh và dịch"
+    "description": "Kho tiện ích đa dạng: video, âm thanh, truyện tranh, truyện chữ, tin tức, diễn đàn, dịch, TTS và công cụ AI"
   },
   "data": [
     {
@@ -205,6 +205,102 @@
       "description": "Diễn đàn Thiên Địa (NSFW): duyệt box, bài viết mới, đọc chủ đề nhiều trang (trích dẫn, spoiler, ảnh, video, cảm xúc, chữ ký), tìm chủ đề.",
       "type": "forum",
       "nsfw": true
+    },
+    {
+      "name": "MangaDex",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/mangadex/mangadex.zip",
+      "version": 1,
+      "source": "https://mangadex.org",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/mangadex/icon.png",
+      "description": "Đọc truyện tranh MangaDex (đa ngôn ngữ, có Tiếng Việt và Tiếng Anh): mới cập nhật, phổ biến, thể loại, tìm kiếm và gợi ý.",
+      "type": "comic",
+      "nsfw": false
+    },
+    {
+      "name": "TruyenQQ",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/truyenqq/truyenqq.zip",
+      "version": 1,
+      "source": "https://truyenqqko.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/truyenqq/icon.png",
+      "description": "Đọc truyện tranh tiếng Việt trên TruyenQQ: mới cập nhật, bảng xếp hạng, thể loại và tìm kiếm.",
+      "type": "comic",
+      "nsfw": false
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/tuoitre/tuoitre.zip",
+      "version": 1,
+      "source": "https://tuoitre.vn",
+      "locale": "vi_VN",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/tuoitre/icon.png",
+      "description": "Đọc báo Tuổi Trẻ Online theo chuyên mục: tin mới nhất, thời sự, kinh doanh, công nghệ, tìm kiếm bài viết.",
+      "type": "news",
+      "nsfw": false
+    },
+    {
+      "name": "Tinh Tế",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/tinhte/tinhte.zip",
+      "version": 1,
+      "source": "https://tinhte.vn",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/tinhte/icon.png",
+      "description": "Diễn đàn công nghệ Tinh Tế: bài viết mới, chuyên mục công nghệ, AI, điện thoại, máy tính, xe, tìm kiếm và bình luận nhiều trang.",
+      "type": "forum",
+      "nsfw": false
+    },
+    {
+      "name": "Wattpad",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/wattpad/wattpad.zip",
+      "version": 1,
+      "source": "https://www.wattpad.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/wattpad/icon.png",
+      "description": "Đọc truyện chữ trên Wattpad (Tiếng Việt & quốc tế): ngôn tình, tiên hiệp, xuyên không, trinh thám, tìm kiếm và mục lục đầy đủ.",
+      "type": "novel",
+      "nsfw": false
+    },
+    {
+      "name": "Apple Podcasts",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/applepodcasts/applepodcasts.zip",
+      "version": 1,
+      "source": "https://podcasts.apple.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/applepodcasts/icon.png",
+      "description": "Nghe Podcast, sách nói, radio trên Apple Podcasts (Việt Nam & quốc tế): BXH, chủ đề, tìm kiếm và phát trực tiếp qua RSS.",
+      "type": "audio",
+      "nsfw": false
+    },
+    {
+      "name": "Wiki & Hán-Việt",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/wikihv/wikihv.zip",
+      "version": 1,
+      "source": "https://vi.wikipedia.org",
+      "locale": "vi_VN",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/wikihv/icon.png",
+      "description": "Công cụ cho Trợ lý AI tra cứu Wikipedia (Việt/Anh/Trung) và từ điển Hán-Việt Thi Viện / Wiktionary.",
+      "type": "tool",
+      "nsfw": false
+    },
+    {
+      "name": "Google Translate TTS",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/googletts/googletts.zip",
+      "version": 1,
+      "source": "https://translate.google.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/googletts/icon.png",
+      "description": "Đọc truyện bằng giọng Google Dịch (hỗ trợ Tiếng Việt, Tiếng Trung, Tiếng Anh, Nhật, Hàn…).",
+      "type": "tts",
+      "nsfw": false
     }
   ]
 }

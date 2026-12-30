@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "Google Translate TTS",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://translate.google.com",
+    "description": "Đọc truyện bằng giọng Google Dịch (hỗ trợ Tiếng Việt, Tiếng Trung, Tiếng Anh, Nhật, Hàn…)",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "tts",
+    "nsfw": false
+  },
+  "script": {
+    "voice": "voice.js",
+    "tts": "tts.js"
+  },
+  "config": {
+    "preload_size": 3,
+    "max_length": 200,
+    "required_api_key": false,
+    "support_url": ""
+  }
+}

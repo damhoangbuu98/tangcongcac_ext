@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "TruyenQQ",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://truyenqqko.com",
+    "regexp": "(https?://)?(www\\.)?truyenqq[a-z0-9]*\\.[a-z]+/truyen-tranh/[^/?#]+",
+    "description": "Đọc truyện tranh tiếng Việt trên TruyenQQ: mới cập nhật, bảng xếp hạng, thể loại và tìm kiếm",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "comic",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền (đổi khi trang chuyển domain)",
+      "mode": "input",
+      "format": "text",
+      "default": "https://truyenqqko.com"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "name": "MangaDex",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://mangadex.org",
+    "regexp": "(https?://)?(www\\.)?mangadex\\.org/(title|manga)/[0-9a-f-]+(/[^?#]*)?",
+    "description": "Đọc truyện tranh MangaDex (đa ngôn ngữ, có Tiếng Việt và Tiếng Anh): mới cập nhật, phổ biến, thể loại, tìm kiếm và gợi ý",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "comic",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "LANG": {
+      "title": "Ngôn ngữ chương",
+      "mode": "select",
+      "format": "single",
+      "values": ["Tiếng Việt (vi)", "Tiếng Anh (en)", "Việt + Anh", "Tất cả"],
+      "default": "Tiếng Việt (vi)"
+    },
+    "QUALITY": {
+      "title": "Chất lượng ảnh",
+      "mode": "select",
+      "format": "single",
+      "values": ["Bản gốc (data)", "Tiết kiệm (data-saver)"],
+      "default": "Bản gốc (data)"
+    },
+    "SHOW_NSFW": {
+      "title": "Hiện nội dung nhạy cảm (NSFW)",
+      "mode": "toggle",
+      "format": "boolean",
+      "default": "false"
+    }
+  }
+}
