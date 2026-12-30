@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "KKPhim",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://phimapi.com",
+    "regexp": "(https?://)?(www\\.)?phimapi\\.com/phim/[^/?#]+",
+    "description": "Xem phim bộ, phim lẻ, hoạt hình, TV Shows (Vietsub / Thuyết minh) qua API KKPhim, phát trực tiếp HLS mượt mà",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "video",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

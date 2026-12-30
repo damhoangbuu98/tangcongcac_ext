@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "LibriVox",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://librivox.org",
+    "regexp": "(https?://)?(www\\.)?librivox\\.org/api/feed/audiobooks/\\?format=json&id=\\d+",
+    "description": "Nghe hơn 15.000 sách nói công cộng miễn phí trên LibriVox (Archive.org MP3 trực tiếp theo từng chương)",
+    "locale": "en",
+    "language": "javascript",
+    "type": "audio",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

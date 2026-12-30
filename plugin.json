@@ -301,6 +301,126 @@
       "description": "Đọc truyện bằng giọng Google Dịch (hỗ trợ Tiếng Việt, Tiếng Trung, Tiếng Anh, Nhật, Hàn…).",
       "type": "tts",
       "nsfw": false
+    },
+    {
+      "name": "KKPhim",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/kkphim/kkphim.zip",
+      "version": 1,
+      "source": "https://phimapi.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/kkphim/icon.png",
+      "description": "Xem phim bộ, phim lẻ, hoạt hình, TV Shows (Vietsub / Thuyết minh) qua API KKPhim, phát trực tiếp HLS mượt mà.",
+      "type": "video",
+      "nsfw": false
+    },
+    {
+      "name": "WEBTOON",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/webtoon/webtoon.zip",
+      "version": 1,
+      "source": "https://www.webtoons.com",
+      "locale": "en",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/webtoon/icon.png",
+      "description": "Đọc truyện tranh cuộn dọc trên WEBTOON: Originals, thể loại, tìm kiếm, mục lục nhiều trang và ảnh chất lượng cao.",
+      "type": "comic",
+      "nsfw": false
+    },
+    {
+      "name": "Dân Trí",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/dantri/dantri.zip",
+      "version": 1,
+      "source": "https://dantri.com.vn",
+      "locale": "vi_VN",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/dantri/icon.png",
+      "description": "Đọc báo Dân Trí theo chuyên mục: tin mới nhất, thời sự, thế giới, kinh doanh, sức mạnh số, tìm kiếm bài viết.",
+      "type": "news",
+      "nsfw": false
+    },
+    {
+      "name": "GenK",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/genk/genk.zip",
+      "version": 1,
+      "source": "https://genk.vn",
+      "locale": "vi_VN",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/genk/icon.png",
+      "description": "Đọc tin tức công nghệ, AI, Mobile, Internet, Khám phá, Apps-Games trên GenK.vn.",
+      "type": "news",
+      "nsfw": false
+    },
+    {
+      "name": "DEV Community",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/devto/devto.zip",
+      "version": 1,
+      "source": "https://dev.to",
+      "locale": "en",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/devto/icon.png",
+      "description": "Đọc bài viết lập trình, AI, công nghệ trên DEV.to (kèm bình luận lồng nhau).",
+      "type": "news",
+      "nsfw": false
+    },
+    {
+      "name": "Hacker News",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/hackernews/hackernews.zip",
+      "version": 1,
+      "source": "https://news.ycombinator.com",
+      "locale": "en",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/hackernews/icon.png",
+      "description": "Diễn đàn công nghệ Hacker News: Trang chủ, Mới nhất, Ask HN, Show HN, tìm kiếm và cây bình luận lồng nhau.",
+      "type": "forum",
+      "nsfw": false
+    },
+    {
+      "name": "LibriVox",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/librivox/librivox.zip",
+      "version": 1,
+      "source": "https://librivox.org",
+      "locale": "en",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/librivox/icon.png",
+      "description": "Nghe hơn 15.000 sách nói công cộng miễn phí trên LibriVox (Archive.org MP3 trực tiếp theo từng chương).",
+      "type": "audio",
+      "nsfw": false
+    },
+    {
+      "name": "ReadNovelFull",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/readnovelfull/readnovelfull.zip",
+      "version": 1,
+      "source": "https://readnovelfull.com",
+      "locale": "en",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/readnovelfull/icon.png",
+      "description": "Đọc truyện tiên hiệp, huyền huyễn, hệ thống, light novel tiếng Anh trên ReadNovelFull: cập nhật nhanh, tìm kiếm và mục lục đầy đủ.",
+      "type": "novel",
+      "nsfw": false
+    },
+    {
+      "name": "Bangumi Name",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/banguminame/banguminame.zip",
+      "version": 1,
+      "source": "https://bgm.tv",
+      "locale": "vi_VN",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/banguminame/icon.png",
+      "description": "Lấy bộ tên nhân vật từ Bangumi (tiểu thuyết, manga, anime) và tự dịch sang Hán-Việt để nhập vào Name riêng.",
+      "type": "name",
+      "nsfw": false
+    },
+    {
+      "name": "Thời tiết, Tỉ giá & GitHub",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/devwebtool/devwebtool.zip",
+      "version": 1,
+      "source": "https://open-meteo.com",
+      "locale": "vi_VN",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/devwebtool/icon.png",
+      "description": "Công cụ cho Trợ lý AI: xem thời tiết theo thành phố, quy đổi tỉ giá ngoại tệ và tra cứu kho GitHub.",
+      "type": "tool",
+      "nsfw": false
     }
   ]
 }

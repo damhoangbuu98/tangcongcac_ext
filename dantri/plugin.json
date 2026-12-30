@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "name": "Dân Trí",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://dantri.com.vn",
+    "regexp": "^(https?://)?(www\\.)?dantri\\.com\\.vn/[^\\s]+-\\d{10,}\\.htm([?#].*)?$",
+    "description": "Đọc báo Dân Trí theo chuyên mục: tin mới nhất, thời sự, thế giới, kinh doanh, sức mạnh số, tìm kiếm bài viết",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "news",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "search": "search.js",
+    "article": "article.js"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "ReadNovelFull",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://readnovelfull.com",
+    "regexp": "(https?://)?(www\\.)?readnovelfull\\.com/[^/?#]+\\.html([?#].*)?",
+    "description": "Đọc truyện tiên hiệp, huyền huyễn, hệ thống, light novel tiếng Anh trên ReadNovelFull: cập nhật nhanh, tìm kiếm và mục lục đầy đủ",
+    "locale": "en",
+    "language": "javascript",
+    "type": "novel",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "name": "GenK",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://genk.vn",
+    "regexp": "^(https?://)?(www\\.)?genk\\.vn/[^\\s]+-\\d{12,}\\.chn([?#].*)?$",
+    "description": "Đọc tin tức công nghệ, AI, Mobile, Internet, Khám phá, Apps-Games trên GenK.vn",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "news",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "search": "search.js",
+    "article": "article.js"
+  }
+}

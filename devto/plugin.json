@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "name": "DEV Community",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://dev.to",
+    "regexp": "^(https?://)?(www\\.)?dev\\.to/[^/]+/[^/?#]+([?#].*)?$",
+    "description": "Đọc bài viết lập trình, AI, công nghệ trên DEV.to (kèm bình luận lồng nhau)",
+    "locale": "en",
+    "language": "javascript",
+    "type": "news",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "article": "article.js"
+  }
+}

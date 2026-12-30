@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "name": "Bangumi Name",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://bgm.tv",
+    "regexp": "(https?://)?(www\\.)?(bgm\\.tv|bangumi\\.tv)/subject/\\d+([?#].*)?",
+    "description": "Lấy bộ tên nhân vật từ Bangumi (tiểu thuyết, manga, anime) và tự dịch sang Hán-Việt để nhập vào Name riêng",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "name",
+    "nsfw": false
+  },
+  "script": {
+    "search": "search.js",
+    "name": "name.js"
+  }
+}

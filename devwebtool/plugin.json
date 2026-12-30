@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "name": "Thời tiết, Tỉ giá & GitHub",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://open-meteo.com",
+    "description": "Công cụ cho Trợ lý AI: xem thời tiết theo thành phố, quy đổi tỉ giá ngoại tệ và tra cứu kho GitHub",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "tool",
+    "nsfw": false
+  },
+  "needs": ["network"],
+  "tools": [
+    {
+      "name": "weather_forecast",
+      "title": "Xem dự báo thời tiết",
+      "description": "Xem nhiệt độ hiện tại và dự báo 5 ngày cho bất kỳ thành phố nào.",
+      "script": "weather.js",
+      "timeout": 25,
+      "input": {
+        "city": { "type": "string", "description": "Tên thành phố (VD: Hanoi, Ho Chi Minh, Tokyo)", "required": true }
+      }
+    },
+    {
+      "name": "exchange_rate",
+      "title": "Quy đổi tỉ giá ngoại tệ",
+      "description": "Quy đổi tiền tệ theo tỉ giá mới nhất (VND, USD, CNY, JPY, EUR, KRW…).",
+      "script": "currency.js",
+      "timeout": 25,
+      "input": {
+        "amount": { "type": "number", "description": "Số tiền cần đổi (mặc định 1)", "required": false },
+        "from": { "type": "string", "description": "Mã tiền nguồn (VD: USD, CNY, JPY)", "required": true },
+        "to": { "type": "string", "description": "Mã tiền đích (VD: VND, USD)", "required": true }
+      }
+    },
+    {
+      "name": "github_repo",
+      "title": "Tra cứu GitHub",
+      "description": "Tìm repository GitHub hoặc đọc thông tin + README của repo (owner/repo).",
+      "script": "github.js",
+      "timeout": 30,
+      "input": {
+        "query": { "type": "string", "description": "Từ khoá tìm repo hoặc tên owner/repo", "required": true }
+      }
+    }
+  ]
+}

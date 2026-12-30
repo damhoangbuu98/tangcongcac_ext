@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "WEBTOON",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://www.webtoons.com",
+    "regexp": "(https?://)?(www\\.|m\\.)?webtoons\\.com/[^/]+/[^/]+/[^/]+/list\\?title_no=\\d+",
+    "description": "Đọc truyện tranh cuộn dọc trên WEBTOON: Originals, thể loại, tìm kiếm, mục lục nhiều trang và ảnh chất lượng cao",
+    "locale": "en",
+    "language": "javascript",
+    "type": "comic",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

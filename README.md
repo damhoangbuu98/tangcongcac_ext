@@ -35,6 +35,16 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | Wattpad | `wattpad/` | wattpad.com | Truyện chữ: ngôn tình, tiên hiệp, xuyên không, quốc tế |
 | Wiki & Hán-Việt | `wikihv/` | vi.wikipedia.org | Công cụ AI: tra Wikipedia và từ điển Hán-Việt |
 | Google Translate TTS | `googletts/` | translate.google.com | TTS: đọc giọng Google Dịch đa ngôn ngữ |
+| KKPhim | `kkphim/` | phimapi.com | Video: phim bộ, phim lẻ, hoạt hình (Vietsub / Thuyết minh, HLS) |
+| WEBTOON | `webtoon/` | webtoons.com | Truyện tranh: Originals, thể loại, mục lục nhiều trang |
+| Dân Trí | `dantri/` | dantri.com.vn | Tin tức: tin mới, thời sự, kinh doanh, sức mạnh số |
+| GenK | `genk/` | genk.vn | Tin tức: công nghệ, AI, Mobile, Internet, Games |
+| DEV Community | `devto/` | dev.to | Tin tức: bài viết lập trình, AI, công nghệ + bình luận |
+| Hacker News | `hackernews/` | news.ycombinator.com | Diễn đàn: công nghệ, Ask HN, Show HN, cây bình luận |
+| LibriVox | `librivox/` | librivox.org | Âm thanh: sách nói công cộng MP3 miễn phí |
+| ReadNovelFull | `readnovelfull/` | readnovelfull.com | Truyện chữ: tiên hiệp, huyền huyễn, light novel tiếng Anh |
+| Bangumi Name | `banguminame/` | bgm.tv | Nguồn Name: lấy tên nhân vật từ Bangumi dịch Hán-Việt |
+| Thời tiết, Tỉ giá & GitHub | `devwebtool/` | open-meteo.com | Công cụ AI: dự báo thời tiết, tỉ giá ngoại tệ, tra GitHub |
 
 Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài (cùng nội dung).
 
@@ -201,8 +211,19 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
 - **Apple Podcasts** (`applepodcasts/`): dùng iTunes Search / Top Podcasts JSON + RSS XML gốc của podcast:
   - BXH theo quốc gia (`vn` / `us` / `jp` / `cn`), chủ đề, tìm kiếm, mục lục các tập lấy từ `<item><enclosure>`, phát MP3/M4A trực tiếp không hết hạn link.
 
-## Công cụ cho Trợ lý AI & TTS
+## Công cụ cho Trợ lý AI, Nguồn Name & TTS
 
 - **Wiki & Hán-Việt** (`wikihv/`, loại `tool`): gồm `wiki_search`, `wiki_read` (Wikipedia `vi` / `en` / `zh`) và `hanviet_lookup` (tra chữ Hán / từ ghép trên `hvdic.thivien.net` và `vi.wiktionary.org`).
+- **Thời tiết, Tỉ giá & GitHub** (`devwebtool/`, loại `tool`): gồm `weather_forecast` (Open-Meteo 5 ngày), `exchange_rate` (Open ER-API) và `github_repo` (tìm repo hoặc đọc README qua `api.github.com`).
+- **Bangumi Name** (`banguminame/`, loại `name`): tìm tác phẩm trên `api.bgm.tv`, lấy nhân vật chính/phụ và tự chuyển qua `Qt.translate(..., "vi")` thành gói `Trung=Việt`.
 - **Google Translate TTS** (`googletts/`, loại `tts`): danh sách 10 ngôn ngữ phổ biến (Việt, Trung, Anh, Nhật, Hàn…), tổng hợp MP3 base64 qua `translate_tts` kèm dự phòng `batchexecute`.
+
+## Tiện ích bổ sung đợt 2 (phim, truyện, báo, diễn đàn, sách nói)
+
+- **KKPhim** (`kkphim/`, `video`): gọi API JSON `phimapi.com`, danh sách tập đa server (Vietsub / Thuyết minh), phát thẳng `link_m3u8` (`native`).
+- **WEBTOON** (`webtoon/`, `comic`): dùng `page.js` + `toc.js` đảo thứ tự từng trang để mục lục xếp từ tập 1, ảnh gửi kèm `Referer: https://www.webtoons.com/`.
+- **Dân Trí** (`dantri/`, `news`) & **GenK** (`genk/`, `news`): đọc tin mới / chuyên mục / tìm kiếm và bài viết sạch kèm ảnh `<figure>`.
+- **DEV Community** (`devto/`, `news`) & **Hacker News** (`hackernews/`, `forum`): API JSON chính thức, đọc bài + cây bình luận lồng nhau.
+- **LibriVox** (`librivox/`, `audio`): đọc JSON `extended=1` lấy thẳng danh sách chương MP3 trên Archive.org.
+- **ReadNovelFull** (`readnovelfull/`, `novel`): đọc mục lục đầy đủ qua `/ajax/chapter-archive?novelId=...` và nội dung `#chr-content`.
 

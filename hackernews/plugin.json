@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "name": "Hacker News",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://news.ycombinator.com",
+    "regexp": "^(https?://)?news\\.ycombinator\\.com/item\\?id=\\d+",
+    "description": "Diễn đàn công nghệ Hacker News: Trang chủ, Mới nhất, Ask HN, Show HN, tìm kiếm và cây bình luận lồng nhau",
+    "locale": "en",
+    "language": "javascript",
+    "type": "forum",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  }
+}
