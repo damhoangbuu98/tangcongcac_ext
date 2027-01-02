@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Đọc Truyện Sex",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://doctruyensex.pro",
+    "regexp": "(https?://)?(www\\.)?(doctruyensex\\.pro|truyenheo\\.com)/truyen/[^/?#]+/?",
+    "description": "Đọc truyện chữ người lớn tiếng Việt (NSFW): truyện mới, truyện hay, truyện hoàn thành, phân loại thể loại và tìm kiếm.",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "novel",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền",
+      "mode": "input",
+      "format": "text",
+      "default": "https://doctruyensex.pro"
+    }
+  }
+}

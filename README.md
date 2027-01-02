@@ -46,6 +46,11 @@ https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/plugin.json
 | Thời tiết, Tỉ giá & GitHub | `devwebtool/` | open-meteo.com | Công cụ AI: dự báo thời tiết, tỉ giá ngoại tệ, tra GitHub |
 | VieNeu Cloud TTS | `vieneucloud/` | tranvanhung203-edge-tts-api.hf.space | TTS: 25 giọng tiếng Việt VieNeu chạy đám mây miễn phí |
 | ZeroTTS Việt | `zerotts/` | tranvanhung203-edge-tts-api.hf.space | TTS: 14 giọng tiếng Việt ZeroTTS (Bảo Trang, Gia Huy, Kim Oanh…) |
+| nHentai | `nhentai/` | nhentai.net | Truyện tranh (NSFW): API v2, mới nhất, phổ biến, tag |
+| HentaiFox | `hentaifox/` | hentaifox.com | Truyện tranh (NSFW): doujinshi, full color, uncensored |
+| Đọc Truyện Sex | `doctruyensex/` | doctruyensex.pro | Truyện chữ tiếng Việt (NSFW): truyện mới, hay, hoàn thành |
+| XVideos | `xvideos/` | xvideos.com | Video (NSFW): nổi bật, Tiếng Việt, tag, HLS / MP4 trực tiếp |
+| Eporner | `eporner/` | eporner.com | Video (NSFW): API v2, 1080p / 4K MP4 trực tiếp |
 
 Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài (cùng nội dung).
 
@@ -231,4 +236,12 @@ Mỗi thư mục gồm `plugin.json`, `icon.png`, `src/` và file zip để cài
 
 - **VieNeu Cloud TTS** (`vieneucloud/`): 25 giọng tiếng Việt VieNeu (Bắc, Trung, Nam) chạy qua đám mây (đổi được `BASE_URL`).
 - **ZeroTTS Việt** (`zerotts/`): 14 giọng tiếng Việt ZeroTTS (Bảo Trang, Gia Huy, Kim Oanh, Hữu Đức, Mai Chi, Quang Minh, Tiến Đạt, Chị Thắm, Quang Vinh…).
+
+## Tiện ích NSFW bổ sung (truyện tranh, truyện chữ, video)
+
+- **nHentai** (`nhentai/`, `comic`, NSFW): gọi API v2 `nhentai.net/api/v2/` (CDN ảnh tự động từ `/cdn`), hỗ trợ mới nhất, phổ biến, tag, lọc ngôn ngữ và truyện liên quan.
+- **HentaiFox** (`hentaifox/`, `comic`, NSFW): đọc HTML `hentaifox.com`, giải mã bảng `g_th` (`webp` / `jpg` / `png`) lấy đủ trang ảnh trong 1 request.
+- **Đọc Truyện Sex** (`doctruyensex/`, `novel`, NSFW): truyện chữ tiếng Việt trên `doctruyensex.pro` (đổi được `DOMAIN`), lấy đủ mục lục nhiều chương qua `/ajax/chapter-options` và nội dung `.chapter-content`.
+- **XVideos** (`xvideos/`, `video`, NSFW): hỗ trợ tiếng Việt (`/lang/vietnamese`, `/tags/vietnamese`), tìm kiếm, video liên quan và phát trực tiếp `HLS` / `MP4`.
+- **Eporner** (`eporner/`, `video`, NSFW): gọi API v2 `eporner.com/api/v2/` và giải hash `/xhr/video/` để phát MP4 trực tiếp tới 4K / 1080p.
 

@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "Eporner",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://www.eporner.com",
+    "regexp": "(https?://)?(www\\.)?eporner\\.com/(video-[a-zA-Z0-9]+|hd-porn/[a-zA-Z0-9]+)/?.*",
+    "description": "Video người lớn chất lượng cao 1080p / 4K trên Eporner (NSFW) qua API v2 chính thức, phát MP4 trực tiếp.",
+    "locale": "en",
+    "language": "javascript",
+    "type": "video",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

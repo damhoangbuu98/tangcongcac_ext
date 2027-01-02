@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "HentaiFox",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://hentaifox.com",
+    "regexp": "(https?://)?(www\\.)?hentaifox\\.com/gallery/\\d+/?",
+    "description": "Đọc truyện tranh manga / doujinshi NSFW trên HentaiFox: mới nhất, tag, ngôn ngữ, tìm kiếm và truyện liên quan.",
+    "locale": "en",
+    "language": "javascript",
+    "type": "comic",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

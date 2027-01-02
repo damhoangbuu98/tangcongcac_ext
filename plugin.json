@@ -433,6 +433,66 @@
       "description": "Đọc truyện tiếng Việt miễn phí với 14 giọng ZeroTTS (Bảo Trang, Gia Huy, Kim Oanh, Hữu Đức, Mai Chi…), không trùng giọng sẵn có.",
       "type": "tts",
       "nsfw": false
+    },
+    {
+      "name": "nHentai",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/nhentai/nhentai.zip",
+      "version": 1,
+      "source": "https://nhentai.net",
+      "locale": "en",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/nhentai/icon.png",
+      "description": "Đọc truyện tranh doujinshi và manga NSFW trên nHentai qua API v2 chính thức: mới nhất, phổ biến, thể loại và tìm kiếm.",
+      "type": "comic",
+      "nsfw": true
+    },
+    {
+      "name": "HentaiFox",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/hentaifox/hentaifox.zip",
+      "version": 1,
+      "source": "https://hentaifox.com",
+      "locale": "en",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/hentaifox/icon.png",
+      "description": "Đọc truyện tranh manga / doujinshi NSFW trên HentaiFox: mới nhất, tag, ngôn ngữ, tìm kiếm và truyện liên quan.",
+      "type": "comic",
+      "nsfw": true
+    },
+    {
+      "name": "Đọc Truyện Sex",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/doctruyensex/doctruyensex.zip",
+      "version": 1,
+      "source": "https://doctruyensex.pro",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/doctruyensex/icon.png",
+      "description": "Đọc truyện chữ người lớn tiếng Việt (NSFW): truyện mới, truyện hay, truyện hoàn thành, phân loại thể loại và tìm kiếm.",
+      "type": "novel",
+      "nsfw": true
+    },
+    {
+      "name": "XVideos",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/xvideos/xvideos.zip",
+      "version": 1,
+      "source": "https://www.xvideos.com",
+      "locale": "vi",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/xvideos/icon.png",
+      "description": "Video người lớn trên XVideos (NSFW): nổi bật, hay nhất, Tiếng Việt, tag và tìm kiếm. Phát HLS / MP4 trực tiếp.",
+      "type": "video",
+      "nsfw": true
+    },
+    {
+      "name": "Eporner",
+      "author": "FreeBook",
+      "path": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/eporner/eporner.zip",
+      "version": 1,
+      "source": "https://www.eporner.com",
+      "locale": "en",
+      "icon": "https://raw.githubusercontent.com/damhoangbuu98/tangcongcac_ext/main/eporner/icon.png",
+      "description": "Video người lớn chất lượng cao 1080p / 4K trên Eporner (NSFW) qua API v2 chính thức, phát MP4 trực tiếp.",
+      "type": "video",
+      "nsfw": true
     }
   ]
 }

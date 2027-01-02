@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "nHentai",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://nhentai.net",
+    "regexp": "(https?://)?(www\\.)?nhentai\\.net/g/\\d+/?",
+    "description": "Đọc truyện tranh doujinshi và manga NSFW trên nHentai qua API v2 chính thức: mới nhất, phổ biến, thể loại và tìm kiếm.",
+    "locale": "en",
+    "language": "javascript",
+    "type": "comic",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "LANG": {
+      "title": "Ngôn ngữ ưu tiên",
+      "mode": "select",
+      "format": "single",
+      "values": ["Tất cả", "Tiếng Anh (English)", "Tiếng Nhật (Japanese)", "Tiếng Trung (Chinese)"],
+      "default": "Tất cả"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "XVideos",
+    "author": "FreeBook",
+    "version": 1,
+    "source": "https://www.xvideos.com",
+    "regexp": "(https?://)?(www\\.)?xvideos\\.com/(video\\.[^/?#]+|video\\d+)/.*",
+    "description": "Video người lớn trên XVideos (NSFW): nổi bật, hay nhất, Tiếng Việt, tag và tìm kiếm. Phát HLS / MP4 trực tiếp.",
+    "locale": "vi",
+    "language": "javascript",
+    "type": "video",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền",
+      "mode": "input",
+      "format": "text",
+      "default": "https://www.xvideos.com"
+    }
+  }
+}
